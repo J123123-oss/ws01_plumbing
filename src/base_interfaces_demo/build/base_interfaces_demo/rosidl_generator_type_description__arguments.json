@@ -1,0 +1,11 @@
+{
+  "package_name": "base_interfaces_demo",
+  "output_dir": "/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo/rosidl_generator_type_description/base_interfaces_demo",
+  "idl_tuples": [
+    "/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo/rosidl_adapter/base_interfaces_demo:msg/Student.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

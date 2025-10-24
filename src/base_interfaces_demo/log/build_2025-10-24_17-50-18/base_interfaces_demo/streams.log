@@ -1,0 +1,238 @@
+[0.006s] Invoking command in '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/py01:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ubuntu/ws01_plumbing/src/base_interfaces_demo -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo
+[0.065s] -- The C compiler identification is GNU 13.3.0
+[0.101s] -- The CXX compiler identification is GNU 13.3.0
+[0.120s] -- Detecting C compiler ABI info
+[0.182s] -- Detecting C compiler ABI info - done
+[0.187s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.187s] -- Detecting C compile features
+[0.188s] -- Detecting C compile features - done
+[0.194s] -- Detecting CXX compiler ABI info
+[0.277s] -- Detecting CXX compiler ABI info - done
+[0.283s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.283s] -- Detecting CXX compile features
+[0.284s] -- Detecting CXX compile features - done
+[0.286s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.394s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.488s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.497s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.548s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.587s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.591s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.113s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.450s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.902s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.906s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[2.020s] -- Found PythonExtra: /usr/bin/python3  
+[2.399s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[2.438s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.476s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.477s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo/rosidl_generator_c>;$<BUILD_INTERFACE:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo/rosidl_typesupport_fastrtps_c>;$<BUILD_INTERFACE:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo/rosidl_typesupport_introspection_c>;$<BUILD_INTERFACE:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo/rosidl_generator_cpp>;$<BUILD_INTERFACE:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo/rosidl_typesupport_fastrtps_cpp>;$<BUILD_INTERFACE:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo/rosidl_typesupport_introspection_cpp>;/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo/rosidl_generator_c;/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo/rosidl_generator_py
+[2.478s] -- Configured cppcheck exclude dirs and/or files: 
+[2.479s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.479s] -- Configured 'flake8' exclude dirs and/or files: 
+[2.480s] -- Added test 'lint_cmake' to check CMake code style
+[2.481s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.485s] -- Added test 'uncrustify' to check C / C++ code style
+[2.485s] -- Configured uncrustify additional arguments: 
+[2.486s] -- Added test 'xmllint' to check XML markup files
+[2.489s] -- Configuring done (2.5s)
+[2.513s] -- Generating done (0.0s)
+[2.518s] -- Build files have been written to: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo
+[2.529s] Invoked command in '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/py01:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ubuntu/ws01_plumbing/src/base_interfaces_demo -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo
+[2.530s] Invoking command in '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/py01:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo -- -j2 -l2
+[2.580s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[2.583s] [  2%] Built target ament_cmake_python_copy_base_interfaces_demo
+[2.774s] [  2%] Built target base_interfaces_demo__rosidl_generator_type_description
+[2.774s] running egg_info
+[2.774s] creating base_interfaces_demo.egg-info
+[2.798s] [  5%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.806s] writing base_interfaces_demo.egg-info/PKG-INFO
+[2.807s] writing dependency_links to base_interfaces_demo.egg-info/dependency_links.txt
+[2.808s] writing top-level names to base_interfaces_demo.egg-info/top_level.txt
+[2.808s] writing manifest file 'base_interfaces_demo.egg-info/SOURCES.txt'
+[2.868s] reading manifest file 'base_interfaces_demo.egg-info/SOURCES.txt'
+[2.870s] writing manifest file 'base_interfaces_demo.egg-info/SOURCES.txt'
+[2.889s] [  5%] Built target ament_cmake_python_build_base_interfaces_demo_egg
+[2.902s] [  8%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[3.059s] [ 11%] [32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_c.dir/rosidl_generator_c/base_interfaces_demo/msg/detail/student__description.c.o[0m
+[3.104s] [ 14%] [32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_c.dir/rosidl_generator_c/base_interfaces_demo/msg/detail/student__functions.c.o[0m
+[3.120s] [ 14%] Built target base_interfaces_demo__cpp
+[3.131s] [ 17%] [32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_c.dir/rosidl_generator_c/base_interfaces_demo/msg/detail/student__type_support.c.o[0m
+[3.163s] [ 20%] [32m[1mLinking C shared library libbase_interfaces_demo__rosidl_generator_c.so[0m
+[3.194s] [ 20%] Built target base_interfaces_demo__rosidl_generator_c
+[3.202s] [ 26%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[3.202s] [ 26%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.431s] [ 29%] [32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_interfaces_demo/msg/detail/student__type_support_c.cpp.o[0m
+[3.472s] [ 32%] [32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_interfaces_demo/msg/student__type_support.cpp.o[0m
+[4.198s] [ 35%] [32m[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_cpp.so[0m
+[4.256s] [ 35%] Built target base_interfaces_demo__rosidl_typesupport_cpp
+[4.274s] [ 38%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[4.601s] [ 41%] [32m[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_fastrtps_c.so[0m
+[4.731s] [ 44%] [32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_interfaces_demo/msg/detail/student__type_support.c.o[0m
+[4.801s] [ 44%] Built target base_interfaces_demo__rosidl_typesupport_fastrtps_c
+[4.809s] [ 47%] [32m[1mLinking C shared library libbase_interfaces_demo__rosidl_typesupport_introspection_c.so[0m
+[4.818s] [ 50%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[4.870s] [ 50%] Built target base_interfaces_demo__rosidl_typesupport_introspection_c
+[4.885s] [ 52%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[5.086s] [ 55%] [32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_interfaces_demo/msg/student__type_support.cpp.o[0m
+[5.128s] [ 58%] [32m[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_c.so[0m
+[5.147s] [ 61%] [32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_interfaces_demo/msg/detail/dds_fastrtps/student__type_support.cpp.o[0m
+[5.168s] [ 61%] Built target base_interfaces_demo__rosidl_typesupport_c
+[5.182s] [ 64%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[5.388s] [ 67%] [32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_interfaces_demo/msg/detail/student__type_support.cpp.o[0m
+[5.548s] [ 70%] [32m[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_fastrtps_cpp.so[0m
+[5.619s] [ 70%] Built target base_interfaces_demo__rosidl_typesupport_fastrtps_cpp
+[5.665s] [ 73%] [32m[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_introspection_cpp.so[0m
+[5.711s] [ 73%] Built target base_interfaces_demo__rosidl_typesupport_introspection_cpp
+[5.724s] [ 73%] Built target base_interfaces_demo
+[5.739s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[5.945s] [ 76%] Built target base_interfaces_demo__py
+[5.960s] [ 79%] [32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_py.dir/rosidl_generator_py/base_interfaces_demo/msg/_student_s.c.o[0m
+[6.118s] [ 82%] [32m[1mLinking C shared library libbase_interfaces_demo__rosidl_generator_py.so[0m
+[6.156s] [ 82%] Built target base_interfaces_demo__rosidl_generator_py
+[6.170s] [ 85%] [32mBuilding C object CMakeFiles/base_interfaces_demo_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[6.192s] [ 88%] [32mBuilding C object CMakeFiles/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[6.271s] [ 91%] [32m[1mLinking C shared module rosidl_generator_py/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.so[0m
+[6.296s] [ 91%] Built target base_interfaces_demo_s__rosidl_typesupport_introspection_c
+[6.311s] [ 94%] [32mBuilding C object CMakeFiles/base_interfaces_demo_s__rosidl_typesupport_c.dir/rosidl_generator_py/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_c.c.o[0m
+[6.368s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.so[0m
+[6.404s] [ 97%] Built target base_interfaces_demo_s__rosidl_typesupport_fastrtps_c
+[6.409s] [100%] [32m[1mLinking C shared module rosidl_generator_py/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.so[0m
+[6.430s] [100%] Built target base_interfaces_demo_s__rosidl_typesupport_c
+[6.443s] Invoked command in '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/py01:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo -- -j2 -l2
+[6.452s] Invoking command in '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/py01:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo
+[6.458s] -- Install configuration: ""
+[6.458s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/ament_index/resource_index/rosidl_interfaces/base_interfaces_demo
+[6.458s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/msg/Student.json
+[6.458s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[6.458s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[6.458s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_generator_c__visibility_control.h
+[6.459s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/student.h
+[6.459s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[6.459s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__struct.h
+[6.460s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__description.c
+[6.460s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__functions.c
+[6.460s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.h
+[6.460s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__functions.h
+[6.460s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.c
+[6.460s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/environment/library_path.sh
+[6.460s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/environment/library_path.dsv
+[6.460s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_c.so
+[6.461s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_c.so" to ""
+[6.461s] -- Up-to-date: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[6.461s] -- Up-to-date: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[6.461s] -- Up-to-date: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[6.461s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_fastrtps_c.h
+[6.461s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[6.461s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_c.so
+[6.461s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_c.so" to ""
+[6.461s] -- Up-to-date: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[6.461s] -- Up-to-date: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[6.461s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[6.461s] -- Up-to-date: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[6.461s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_introspection_c.h
+[6.461s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.c
+[6.463s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_c.so
+[6.463s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_c.so" to ""
+[6.463s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_c.so
+[6.463s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_c.so" to ""
+[6.464s] -- Up-to-date: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[6.464s] -- Up-to-date: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[6.464s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_generator_cpp__visibility_control.hpp
+[6.464s] -- Up-to-date: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[6.464s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__builder.hpp
+[6.464s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__struct.hpp
+[6.464s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__traits.hpp
+[6.464s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.hpp
+[6.464s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/student.hpp
+[6.464s] -- Up-to-date: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[6.467s] -- Up-to-date: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[6.468s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[6.468s] -- Up-to-date: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[6.468s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_fastrtps_cpp.hpp
+[6.468s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/dds_fastrtps
+[6.468s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_cpp.so
+[6.468s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_cpp.so" to ""
+[6.468s] -- Up-to-date: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[6.468s] -- Up-to-date: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[6.468s] -- Up-to-date: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[6.468s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.cpp
+[6.468s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_introspection_cpp.hpp
+[6.468s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_cpp.so
+[6.469s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_cpp.so" to ""
+[6.469s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_cpp.so
+[6.469s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_cpp.so" to ""
+[6.469s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/environment/pythonpath.sh
+[6.469s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/environment/pythonpath.dsv
+[6.469s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info
+[6.469s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info/top_level.txt
+[6.469s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info/SOURCES.txt
+[6.469s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info/PKG-INFO
+[6.469s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info/dependency_links.txt
+[6.469s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo
+[6.469s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.so
+[6.470s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.so
+[6.470s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.so
+[6.470s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_introspection_c.c
+[6.470s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg
+[6.470s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg/_student_s.c
+[6.470s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg/__init__.py
+[6.470s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg/_student.py
+[6.470s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/__init__.py
+[6.470s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_c.c
+[6.470s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_fastrtps_c.c
+[6.490s] Listing '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo'...
+[6.490s] Compiling '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/__init__.py'...
+[6.490s] Listing '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg'...
+[6.490s] Compiling '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg/__init__.py'...
+[6.490s] Compiling '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg/_student.py'...
+[6.493s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.so
+[6.494s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.so" to ""
+[6.494s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.so
+[6.494s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.so" to ""
+[6.494s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.so
+[6.494s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.so" to ""
+[6.494s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_py.so
+[6.495s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_py.so" to ""
+[6.495s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/msg/Student.idl
+[6.495s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/msg/Student.msg
+[6.495s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/ament_index/resource_index/package_run_dependencies/base_interfaces_demo
+[6.496s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/ament_index/resource_index/parent_prefix_path/base_interfaces_demo
+[6.497s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/environment/ament_prefix_path.sh
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/environment/ament_prefix_path.dsv
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/environment/path.sh
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/environment/path.dsv
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.bash
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.sh
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.zsh
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.dsv
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/package.dsv
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/ament_index/resource_index/packages/base_interfaces_demo
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cExport.cmake
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cExport-noconfig.cmake
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cExport.cmake
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cExport.cmake
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cExport.cmake
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cExport-noconfig.cmake
+[6.498s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cppExport.cmake
+[6.499s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cppExport.cmake
+[6.499s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[6.499s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cppExport.cmake
+[6.499s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[6.500s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cppExport.cmake
+[6.500s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cppExport-noconfig.cmake
+[6.500s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_pyExport.cmake
+[6.500s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_pyExport-noconfig.cmake
+[6.500s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake-extras.cmake
+[6.500s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.500s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.500s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_libraries-extras.cmake
+[6.500s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_targets-extras.cmake
+[6.500s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[6.500s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[6.500s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demoConfig.cmake
+[6.500s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demoConfig-version.cmake
+[6.500s] -- Installing: /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/package.xml
+[6.501s] Invoked command in '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/py01:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ubuntu/ws01_plumbing/src/base_interfaces_demo/build/base_interfaces_demo
