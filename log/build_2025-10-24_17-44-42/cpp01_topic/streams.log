@@ -1,0 +1,30 @@
+[0.010s] Invoking command in '/home/ubuntu/ws01_plumbing/build/cpp01_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/py01:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ubuntu/ws01_plumbing/src/cpp01_topic -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ws01_plumbing/install/cpp01_topic
+[0.032s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.203s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.242s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.254s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.271s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.285s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.360s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.362s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.445s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.530s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.568s] -- Configuring incomplete, errors occurred!
+[0.569s] [31mCMake Error at CMakeLists.txt:12 (find_package):
+[0.569s]   By not providing "Findbase_interfaces_demo.cmake" in CMAKE_MODULE_PATH this
+[0.569s]   project has asked CMake to find a package configuration file provided by
+[0.569s]   "base_interfaces_demo", but CMake did not find one.
+[0.569s] 
+[0.569s]   Could not find a package configuration file provided by
+[0.569s]   "base_interfaces_demo" with any of the following names:
+[0.569s] 
+[0.569s]     base_interfaces_demoConfig.cmake
+[0.569s]     base_interfaces_demo-config.cmake
+[0.569s] 
+[0.569s]   Add the installation prefix of "base_interfaces_demo" to CMAKE_PREFIX_PATH
+[0.569s]   or set "base_interfaces_demo_DIR" to a directory containing one of the
+[0.569s]   above files.  If "base_interfaces_demo" provides a separate development
+[0.569s]   package or SDK, be sure it has been installed.
+[0.569s] 
+[0.569s] [0m
+[0.581s] Invoked command in '/home/ubuntu/ws01_plumbing/build/cpp01_topic' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/py01:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ubuntu/ws01_plumbing/src/cpp01_topic -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ws01_plumbing/install/cpp01_topic

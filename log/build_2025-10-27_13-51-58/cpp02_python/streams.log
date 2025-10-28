@@ -1,0 +1,32 @@
+[0.723s] Invoking command in '/home/ubuntu/ws01_plumbing/src/cpp02_python': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ws01_plumbing/build/cpp02_python/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ws01_plumbing/install/cpp02_python/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/cpp02_python build --build-base /home/ubuntu/ws01_plumbing/build/cpp02_python/build install --record /home/ubuntu/ws01_plumbing/build/cpp02_python/install.log --single-version-externally-managed install_data
+[0.900s] running egg_info
+[0.900s] creating ../../build/cpp02_python/cpp02_python.egg-info
+[0.913s] writing ../../build/cpp02_python/cpp02_python.egg-info/PKG-INFO
+[0.913s] writing dependency_links to ../../build/cpp02_python/cpp02_python.egg-info/dependency_links.txt
+[0.913s] writing requirements to ../../build/cpp02_python/cpp02_python.egg-info/requires.txt
+[0.913s] writing top-level names to ../../build/cpp02_python/cpp02_python.egg-info/top_level.txt
+[0.913s] writing manifest file '../../build/cpp02_python/cpp02_python.egg-info/SOURCES.txt'
+[0.935s] reading manifest file '../../build/cpp02_python/cpp02_python.egg-info/SOURCES.txt'
+[0.935s] writing manifest file '../../build/cpp02_python/cpp02_python.egg-info/SOURCES.txt'
+[0.935s] running build
+[0.935s] running build_py
+[0.935s] creating /home/ubuntu/ws01_plumbing/build/cpp02_python/build
+[0.935s] creating /home/ubuntu/ws01_plumbing/build/cpp02_python/build/lib
+[0.935s] creating /home/ubuntu/ws01_plumbing/build/cpp02_python/build/lib/cpp02_python
+[0.936s] copying cpp02_python/__init__.py -> /home/ubuntu/ws01_plumbing/build/cpp02_python/build/lib/cpp02_python
+[0.936s] running install
+[0.941s] running install_lib
+[0.950s] creating /home/ubuntu/ws01_plumbing/install/cpp02_python/lib/python3.12/site-packages/cpp02_python
+[0.950s] copying /home/ubuntu/ws01_plumbing/build/cpp02_python/build/lib/cpp02_python/__init__.py -> /home/ubuntu/ws01_plumbing/install/cpp02_python/lib/python3.12/site-packages/cpp02_python
+[0.953s] byte-compiling /home/ubuntu/ws01_plumbing/install/cpp02_python/lib/python3.12/site-packages/cpp02_python/__init__.py to __init__.cpython-312.pyc
+[0.953s] running install_data
+[0.953s] creating /home/ubuntu/ws01_plumbing/install/cpp02_python/share/ament_index
+[0.953s] creating /home/ubuntu/ws01_plumbing/install/cpp02_python/share/ament_index/resource_index
+[0.953s] creating /home/ubuntu/ws01_plumbing/install/cpp02_python/share/ament_index/resource_index/packages
+[0.953s] copying resource/cpp02_python -> /home/ubuntu/ws01_plumbing/install/cpp02_python/share/ament_index/resource_index/packages
+[0.953s] copying package.xml -> /home/ubuntu/ws01_plumbing/install/cpp02_python/share/cpp02_python
+[0.953s] running install_egg_info
+[0.970s] Copying ../../build/cpp02_python/cpp02_python.egg-info to /home/ubuntu/ws01_plumbing/install/cpp02_python/lib/python3.12/site-packages/cpp02_python-0.0.0-py3.12.egg-info
+[0.974s] running install_scripts
+[1.069s] writing list of installed files to '/home/ubuntu/ws01_plumbing/build/cpp02_python/install.log'
+[1.105s] Invoked command in '/home/ubuntu/ws01_plumbing/src/cpp02_python' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ws01_plumbing/build/cpp02_python/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ws01_plumbing/install/cpp02_python/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/cpp02_python build --build-base /home/ubuntu/ws01_plumbing/build/cpp02_python/build install --record /home/ubuntu/ws01_plumbing/build/cpp02_python/install.log --single-version-externally-managed install_data

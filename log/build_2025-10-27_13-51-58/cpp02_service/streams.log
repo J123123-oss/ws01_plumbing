@@ -1,0 +1,53 @@
+[0.010s] Invoking command in '/home/ubuntu/ws01_plumbing/build/cpp02_service': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake /home/ubuntu/ws01_plumbing/src/cpp02_service -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ws01_plumbing/install/cpp02_service
+[0.136s] -- The C compiler identification is GNU 13.3.0
+[0.193s] -- The CXX compiler identification is GNU 13.3.0
+[0.225s] -- Detecting C compiler ABI info
+[0.357s] -- Detecting C compiler ABI info - done
+[0.370s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.373s] -- Detecting C compile features
+[0.374s] -- Detecting C compile features - done
+[0.387s] -- Detecting CXX compiler ABI info
+[0.582s] -- Detecting CXX compiler ABI info - done
+[0.596s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.597s] -- Detecting CXX compile features
+[0.598s] -- Detecting CXX compile features - done
+[0.604s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.762s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.869s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.959s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.011s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.061s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.100s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.197s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.203s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.276s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.294s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.317s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.384s] -- Found base_interfaces_demo: 0.0.0 (/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake)
+[1.420s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.496s] -- Added test 'lint_cmake' to check CMake code style
+[1.498s] -- Added test 'xmllint' to check XML markup files
+[1.500s] -- Configuring done (1.5s)
+[1.504s] -- Generating done (0.0s)
+[1.508s] -- Build files have been written to: /home/ubuntu/ws01_plumbing/build/cpp02_service
+[1.517s] Invoked command in '/home/ubuntu/ws01_plumbing/build/cpp02_service' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake /home/ubuntu/ws01_plumbing/src/cpp02_service -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ws01_plumbing/install/cpp02_service
+[1.519s] Invoking command in '/home/ubuntu/ws01_plumbing/build/cpp02_service': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/ubuntu/ws01_plumbing/build/cpp02_service -- -j2 -l2
+[1.547s] Invoked command in '/home/ubuntu/ws01_plumbing/build/cpp02_service' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/ubuntu/ws01_plumbing/build/cpp02_service -- -j2 -l2
+[1.548s] Invoking command in '/home/ubuntu/ws01_plumbing/build/cpp02_service': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/ubuntu/ws01_plumbing/build/cpp02_service
+[1.553s] -- Install configuration: ""
+[1.553s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp02_service/share/ament_index/resource_index/package_run_dependencies/cpp02_service
+[1.553s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp02_service/share/ament_index/resource_index/parent_prefix_path/cpp02_service
+[1.553s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp02_service/share/cpp02_service/environment/ament_prefix_path.sh
+[1.553s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp02_service/share/cpp02_service/environment/ament_prefix_path.dsv
+[1.553s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp02_service/share/cpp02_service/environment/path.sh
+[1.554s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp02_service/share/cpp02_service/environment/path.dsv
+[1.554s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp02_service/share/cpp02_service/local_setup.bash
+[1.554s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp02_service/share/cpp02_service/local_setup.sh
+[1.554s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp02_service/share/cpp02_service/local_setup.zsh
+[1.554s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp02_service/share/cpp02_service/local_setup.dsv
+[1.554s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp02_service/share/cpp02_service/package.dsv
+[1.555s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp02_service/share/ament_index/resource_index/packages/cpp02_service
+[1.555s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp02_service/share/cpp02_service/cmake/cpp02_serviceConfig.cmake
+[1.555s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp02_service/share/cpp02_service/cmake/cpp02_serviceConfig-version.cmake
+[1.556s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp02_service/share/cpp02_service/package.xml
+[1.556s] Invoked command in '/home/ubuntu/ws01_plumbing/build/cpp02_service' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/ubuntu/ws01_plumbing/build/cpp02_service

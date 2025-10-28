@@ -1,0 +1,24 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/param_server.dir/src/param_server.cpp.o[0m
+[ 75%] Built target param_client
+[100%] [32m[1mLinking CXX executable param_server[0m
+[100%] Built target param_server
+-- Install configuration: ""
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/lib/cpp04_param/param_server
+-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/cpp04_param/lib/cpp04_param/param_server" to ""
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/lib/cpp04_param/param_client
+-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/cpp04_param/lib/cpp04_param/param_client" to ""
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/ament_index/resource_index/package_run_dependencies/cpp04_param
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/ament_index/resource_index/parent_prefix_path/cpp04_param
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/ament_prefix_path.sh
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/ament_prefix_path.dsv
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/path.sh
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/path.dsv
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.bash
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.sh
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.zsh
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.dsv
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/package.dsv
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/ament_index/resource_index/packages/cpp04_param
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/cmake/cpp04_paramConfig.cmake
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/cmake/cpp04_paramConfig-version.cmake
+-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/package.xml

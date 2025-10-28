@@ -1,0 +1,34 @@
+[0.514s] Invoking command in '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ws01_plumbing/build/base_interfaces_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/base_interfaces_demo build --build-base /home/ubuntu/ws01_plumbing/build/base_interfaces_demo/build install --record /home/ubuntu/ws01_plumbing/build/base_interfaces_demo/install.log --single-version-externally-managed install_data
+[0.844s] running egg_info
+[0.844s] creating ../../build/base_interfaces_demo/base_interfaces_demo.egg-info
+[0.858s] writing ../../build/base_interfaces_demo/base_interfaces_demo.egg-info/PKG-INFO
+[0.858s] writing dependency_links to ../../build/base_interfaces_demo/base_interfaces_demo.egg-info/dependency_links.txt
+[0.859s] writing requirements to ../../build/base_interfaces_demo/base_interfaces_demo.egg-info/requires.txt
+[0.859s] writing top-level names to ../../build/base_interfaces_demo/base_interfaces_demo.egg-info/top_level.txt
+[0.859s] writing manifest file '../../build/base_interfaces_demo/base_interfaces_demo.egg-info/SOURCES.txt'
+[0.879s] reading manifest file '../../build/base_interfaces_demo/base_interfaces_demo.egg-info/SOURCES.txt'
+[0.879s] writing manifest file '../../build/base_interfaces_demo/base_interfaces_demo.egg-info/SOURCES.txt'
+[0.880s] running build
+[0.880s] running build_py
+[0.880s] creating /home/ubuntu/ws01_plumbing/build/base_interfaces_demo/build
+[0.880s] creating /home/ubuntu/ws01_plumbing/build/base_interfaces_demo/build/lib
+[0.880s] creating /home/ubuntu/ws01_plumbing/build/base_interfaces_demo/build/lib/base_interfaces_demo
+[0.880s] copying base_interfaces_demo/__init__.py -> /home/ubuntu/ws01_plumbing/build/base_interfaces_demo/build/lib/base_interfaces_demo
+[0.880s] running install
+[0.885s] running install_lib
+[0.895s] creating /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo
+[0.895s] copying /home/ubuntu/ws01_plumbing/build/base_interfaces_demo/build/lib/base_interfaces_demo/__init__.py -> /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo
+[0.895s] byte-compiling /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/__init__.py to __init__.cpython-312.pyc
+[0.895s] running install_data
+[0.895s] creating /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/ament_index
+[0.895s] creating /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/ament_index/resource_index
+[0.895s] creating /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/ament_index/resource_index/packages
+[0.895s] copying resource/base_interfaces_demo -> /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/ament_index/resource_index/packages
+[0.895s] copying package.xml -> /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo
+[0.895s] creating /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/msg
+[0.895s] copying msg/Student.msg -> /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/msg
+[0.896s] running install_egg_info
+[0.907s] Copying ../../build/base_interfaces_demo/base_interfaces_demo.egg-info to /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info
+[0.908s] running install_scripts
+[0.983s] writing list of installed files to '/home/ubuntu/ws01_plumbing/build/base_interfaces_demo/install.log'
+[1.001s] Invoked command in '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ws01_plumbing/build/base_interfaces_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/base_interfaces_demo build --build-base /home/ubuntu/ws01_plumbing/build/base_interfaces_demo/build install --record /home/ubuntu/ws01_plumbing/build/base_interfaces_demo/install.log --single-version-externally-managed install_data

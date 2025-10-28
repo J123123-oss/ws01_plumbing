@@ -1,0 +1,41 @@
+[0.609s] Invoking command in '/home/ubuntu/ws01_plumbing/src/py02_service': CMAKE_PREFIX_PATH=/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/cpp02_service:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ws01_plumbing/build/py02_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ws01_plumbing/install/py02_service/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/cpp02_python/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py02_service build --build-base /home/ubuntu/ws01_plumbing/build/py02_service/build install --record /home/ubuntu/ws01_plumbing/build/py02_service/install.log --single-version-externally-managed install_data
+[0.776s] running egg_info
+[0.776s] creating ../../build/py02_service/py02_service.egg-info
+[0.785s] writing ../../build/py02_service/py02_service.egg-info/PKG-INFO
+[0.785s] writing dependency_links to ../../build/py02_service/py02_service.egg-info/dependency_links.txt
+[0.786s] writing entry points to ../../build/py02_service/py02_service.egg-info/entry_points.txt
+[0.786s] writing requirements to ../../build/py02_service/py02_service.egg-info/requires.txt
+[0.786s] writing top-level names to ../../build/py02_service/py02_service.egg-info/top_level.txt
+[0.786s] writing manifest file '../../build/py02_service/py02_service.egg-info/SOURCES.txt'
+[0.804s] reading manifest file '../../build/py02_service/py02_service.egg-info/SOURCES.txt'
+[0.804s] writing manifest file '../../build/py02_service/py02_service.egg-info/SOURCES.txt'
+[0.805s] running build
+[0.805s] running build_py
+[0.805s] creating /home/ubuntu/ws01_plumbing/build/py02_service/build
+[0.805s] creating /home/ubuntu/ws01_plumbing/build/py02_service/build/lib
+[0.805s] creating /home/ubuntu/ws01_plumbing/build/py02_service/build/lib/py02_service
+[0.805s] copying py02_service/server02.py -> /home/ubuntu/ws01_plumbing/build/py02_service/build/lib/py02_service
+[0.806s] copying py02_service/__init__.py -> /home/ubuntu/ws01_plumbing/build/py02_service/build/lib/py02_service
+[0.806s] copying py02_service/client02.py -> /home/ubuntu/ws01_plumbing/build/py02_service/build/lib/py02_service
+[0.806s] running install
+[0.811s] running install_lib
+[0.819s] creating /home/ubuntu/ws01_plumbing/install/py02_service/lib/python3.12/site-packages/py02_service
+[0.819s] copying /home/ubuntu/ws01_plumbing/build/py02_service/build/lib/py02_service/server02.py -> /home/ubuntu/ws01_plumbing/install/py02_service/lib/python3.12/site-packages/py02_service
+[0.819s] copying /home/ubuntu/ws01_plumbing/build/py02_service/build/lib/py02_service/__init__.py -> /home/ubuntu/ws01_plumbing/install/py02_service/lib/python3.12/site-packages/py02_service
+[0.819s] copying /home/ubuntu/ws01_plumbing/build/py02_service/build/lib/py02_service/client02.py -> /home/ubuntu/ws01_plumbing/install/py02_service/lib/python3.12/site-packages/py02_service
+[0.819s] byte-compiling /home/ubuntu/ws01_plumbing/install/py02_service/lib/python3.12/site-packages/py02_service/server02.py to server02.cpython-312.pyc
+[0.820s] byte-compiling /home/ubuntu/ws01_plumbing/install/py02_service/lib/python3.12/site-packages/py02_service/__init__.py to __init__.cpython-312.pyc
+[0.820s] byte-compiling /home/ubuntu/ws01_plumbing/install/py02_service/lib/python3.12/site-packages/py02_service/client02.py to client02.cpython-312.pyc
+[0.820s] running install_data
+[0.820s] creating /home/ubuntu/ws01_plumbing/install/py02_service/share/ament_index
+[0.820s] creating /home/ubuntu/ws01_plumbing/install/py02_service/share/ament_index/resource_index
+[0.821s] creating /home/ubuntu/ws01_plumbing/install/py02_service/share/ament_index/resource_index/packages
+[0.821s] copying resource/py02_service -> /home/ubuntu/ws01_plumbing/install/py02_service/share/ament_index/resource_index/packages
+[0.821s] copying package.xml -> /home/ubuntu/ws01_plumbing/install/py02_service/share/py02_service
+[0.823s] running install_egg_info
+[0.831s] Copying ../../build/py02_service/py02_service.egg-info to /home/ubuntu/ws01_plumbing/install/py02_service/lib/python3.12/site-packages/py02_service-0.0.0-py3.12.egg-info
+[0.831s] running install_scripts
+[0.899s] Installing client02 script to /home/ubuntu/ws01_plumbing/install/py02_service/lib/py02_service
+[0.899s] Installing server02 script to /home/ubuntu/ws01_plumbing/install/py02_service/lib/py02_service
+[0.899s] writing list of installed files to '/home/ubuntu/ws01_plumbing/build/py02_service/install.log'
+[0.916s] Invoked command in '/home/ubuntu/ws01_plumbing/src/py02_service' returned '0': CMAKE_PREFIX_PATH=/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/cpp02_service:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ws01_plumbing/build/py02_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ws01_plumbing/install/py02_service/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/cpp02_python/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py02_service build --build-base /home/ubuntu/ws01_plumbing/build/py02_service/build install --record /home/ubuntu/ws01_plumbing/build/py02_service/install.log --single-version-externally-managed install_data

@@ -1,0 +1,473 @@
+[0.000000] (-) TimerEvent: {}
+[0.000252] (-) JobUnselected: {'identifier': 'cpp01_topic'}
+[0.000287] (-) JobUnselected: {'identifier': 'cpp02_service'}
+[0.000298] (-) JobUnselected: {'identifier': 'cpp03_action'}
+[0.000305] (-) JobUnselected: {'identifier': 'py01_topic'}
+[0.000311] (-) JobUnselected: {'identifier': 'py02_service'}
+[0.000316] (-) JobUnselected: {'identifier': 'py03_action'}
+[0.000323] (base_interfaces_demo) JobQueued: {'identifier': 'base_interfaces_demo', 'dependencies': OrderedDict()}
+[0.000501] (base_interfaces_demo) JobStarted: {'identifier': 'base_interfaces_demo'}
+[0.008863] (base_interfaces_demo) JobProgress: {'identifier': 'base_interfaces_demo', 'progress': 'cmake'}
+[0.010826] (base_interfaces_demo) JobProgress: {'identifier': 'base_interfaces_demo', 'progress': 'build'}
+[0.010860] (base_interfaces_demo) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ubuntu/ws01_plumbing/build/base_interfaces_demo', '--', '-j2', '-l2'], 'cwd': '/home/ubuntu/ws01_plumbing/build/base_interfaces_demo', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/ubuntu', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/ubuntu/ws01_plumbing/src', 'TERM_PROGRAM_VERSION': '1.105.1', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2215', 'BUNDLED_DEBUGPY_PATH': '/home/ubuntu/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=ee65398b406be48706da23a168fb1626', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/install:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install:/home/ubuntu/ws_test/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ubuntu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ubuntu/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/scripts/noConfigScripts:/home/ubuntu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand', 'SESSION_MANAGER': 'local/ubuntu:@/tmp/.ICE-unix/2215,unix/ubuntu:/tmp/.ICE-unix/2215', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/f4b2c84f_3dd2_4faf_87b2_e4b5be641cef', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/ubuntu/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-81f4d4735a09fbcf.txt', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'PYTHONSTARTUP': '/home/ubuntu/.config/Code/User/workspaceStorage/871038a8614b84550ee2305c06ad8b34/ms-python.python/pythonrc.py', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XV22E3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-5d75c9900d.sock', 'GNOME_TERMINAL_SERVICE': ':1.105', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_service:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ubuntu/ws01_plumbing/build/base_interfaces_demo', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=ee65398b406be48706da23a168fb1626', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ubuntu/ws01_plumbing/install/py02_service/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/cpp02_python/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/install/cpp02_service:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy'}), 'shell': False}
+[0.114215] (-) TimerEvent: {}
+[0.117218] (base_interfaces_demo) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.141259] (base_interfaces_demo) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.215519] (base_interfaces_demo) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[0.215648] (-) TimerEvent: {}
+[0.219424] (base_interfaces_demo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.262245] (base_interfaces_demo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.290003] (base_interfaces_demo) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[0.292465] (base_interfaces_demo) StdoutLine: {'line': b'-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[0.318349] (-) TimerEvent: {}
+[0.428063] (-) TimerEvent: {}
+[0.529189] (-) TimerEvent: {}
+[0.602545] (base_interfaces_demo) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[0.631388] (-) TimerEvent: {}
+[0.702907] (base_interfaces_demo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.732672] (-) TimerEvent: {}
+[0.822532] (base_interfaces_demo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.823618] (base_interfaces_demo) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[0.835101] (-) TimerEvent: {}
+[0.938489] (-) TimerEvent: {}
+[1.026999] (base_interfaces_demo) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[1.038993] (-) TimerEvent: {}
+[1.043666] (base_interfaces_demo) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[1.078206] (base_interfaces_demo) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.078351] (base_interfaces_demo) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[1.078416] (base_interfaces_demo) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.082124] (base_interfaces_demo) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.082539] (base_interfaces_demo) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[1.090911] (base_interfaces_demo) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.092662] (base_interfaces_demo) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.108148] (base_interfaces_demo) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.108504] (base_interfaces_demo) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.111011] (base_interfaces_demo) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.116330] (base_interfaces_demo) StdoutLine: {'line': b'-- Configuring done (1.0s)\n'}
+[1.139159] (-) TimerEvent: {}
+[1.162948] (base_interfaces_demo) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.173073] (base_interfaces_demo) StdoutLine: {'line': b'-- Build files have been written to: /home/ubuntu/ws01_plumbing/build/base_interfaces_demo\n'}
+[1.210176] (base_interfaces_demo) StdoutLine: {'line': b'[  0%] Built target ament_cmake_python_copy_base_interfaces_demo\n'}
+[1.214293] (base_interfaces_demo) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[1.239703] (-) TimerEvent: {}
+[1.340948] (-) TimerEvent: {}
+[1.432522] (base_interfaces_demo) StdoutLine: {'line': b'running egg_info\n'}
+[1.444280] (-) TimerEvent: {}
+[1.449738] (base_interfaces_demo) StdoutLine: {'line': b'writing base_interfaces_demo.egg-info/PKG-INFO\n'}
+[1.450209] (base_interfaces_demo) StdoutLine: {'line': b'writing dependency_links to base_interfaces_demo.egg-info/dependency_links.txt\n'}
+[1.452865] (base_interfaces_demo) StdoutLine: {'line': b'writing top-level names to base_interfaces_demo.egg-info/top_level.txt\n'}
+[1.464692] (base_interfaces_demo) StdoutLine: {'line': b'[  1%] Built target base_interfaces_demo__rosidl_generator_type_description\n'}
+[1.499346] (base_interfaces_demo) StdoutLine: {'line': b"reading manifest file 'base_interfaces_demo.egg-info/SOURCES.txt'\n"}
+[1.501970] (base_interfaces_demo) StdoutLine: {'line': b"writing manifest file 'base_interfaces_demo.egg-info/SOURCES.txt'\n"}
+[1.502409] (base_interfaces_demo) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[1.533714] (base_interfaces_demo) StdoutLine: {'line': b'[  3%] Built target ament_cmake_python_build_base_interfaces_demo_egg\n'}
+[1.540947] (base_interfaces_demo) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[1.544574] (-) TimerEvent: {}
+[1.645277] (-) TimerEvent: {}
+[1.748027] (-) TimerEvent: {}
+[1.848359] (-) TimerEvent: {}
+[1.948592] (-) TimerEvent: {}
+[2.050773] (-) TimerEvent: {}
+[2.151298] (-) TimerEvent: {}
+[2.252440] (-) TimerEvent: {}
+[2.307586] (base_interfaces_demo) StdoutLine: {'line': b'[  5%] Built target base_interfaces_demo__cpp\n'}
+[2.329474] (base_interfaces_demo) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_c.dir/rosidl_generator_c/base_interfaces_demo/msg/detail/student__functions.c.o\x1b[0m\n'}
+[2.333289] (base_interfaces_demo) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_c.dir/rosidl_generator_c/base_interfaces_demo/msg/detail/student__description.c.o\x1b[0m\n'}
+[2.352632] (-) TimerEvent: {}
+[2.437813] (base_interfaces_demo) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_c.dir/rosidl_generator_c/base_interfaces_demo/msg/detail/student__type_support.c.o\x1b[0m\n'}
+[2.452907] (-) TimerEvent: {}
+[2.454466] (base_interfaces_demo) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_c.dir/rosidl_generator_c/base_interfaces_demo/srv/detail/add_ints__description.c.o\x1b[0m\n'}
+[2.460211] (base_interfaces_demo) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_c.dir/rosidl_generator_c/base_interfaces_demo/srv/detail/add_ints__functions.c.o\x1b[0m\n'}
+[2.532359] (base_interfaces_demo) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_c.dir/rosidl_generator_c/base_interfaces_demo/srv/detail/add_ints__type_support.c.o\x1b[0m\n'}
+[2.547543] (base_interfaces_demo) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_c.dir/rosidl_generator_c/base_interfaces_demo/action/detail/progress__description.c.o\x1b[0m\n'}
+[2.553449] (-) TimerEvent: {}
+[2.595725] (base_interfaces_demo) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_c.dir/rosidl_generator_c/base_interfaces_demo/action/detail/progress__functions.c.o\x1b[0m\n'}
+[2.653702] (-) TimerEvent: {}
+[2.655097] (base_interfaces_demo) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_c.dir/rosidl_generator_c/base_interfaces_demo/action/detail/progress__type_support.c.o\x1b[0m\n'}
+[2.754038] (-) TimerEvent: {}
+[2.824330] (base_interfaces_demo) StdoutLine: {'line': b'[ 24%] \x1b[32m\x1b[1mLinking C shared library libbase_interfaces_demo__rosidl_generator_c.so\x1b[0m\n'}
+[2.854711] (-) TimerEvent: {}
+[2.873820] (base_interfaces_demo) StdoutLine: {'line': b'[ 24%] Built target base_interfaces_demo__rosidl_generator_c\n'}
+[2.883530] (base_interfaces_demo) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.893550] (base_interfaces_demo) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.955031] (-) TimerEvent: {}
+[3.055265] (-) TimerEvent: {}
+[3.156540] (-) TimerEvent: {}
+[3.256997] (-) TimerEvent: {}
+[3.360329] (-) TimerEvent: {}
+[3.412522] (base_interfaces_demo) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_interfaces_demo/msg/student__type_support.cpp.o\x1b[0m\n'}
+[3.462826] (-) TimerEvent: {}
+[3.563670] (-) TimerEvent: {}
+[3.665024] (-) TimerEvent: {}
+[3.766851] (-) TimerEvent: {}
+[3.866171] (base_interfaces_demo) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_interfaces_demo/msg/detail/student__type_support_c.cpp.o\x1b[0m\n'}
+[3.867063] (-) TimerEvent: {}
+[3.968330] (-) TimerEvent: {}
+[4.070825] (-) TimerEvent: {}
+[4.172165] (-) TimerEvent: {}
+[4.174321] (base_interfaces_demo) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_interfaces_demo/srv/add_ints__type_support.cpp.o\x1b[0m\n'}
+[4.273854] (-) TimerEvent: {}
+[4.374325] (-) TimerEvent: {}
+[4.476931] (-) TimerEvent: {}
+[4.577357] (-) TimerEvent: {}
+[4.677885] (-) TimerEvent: {}
+[4.692351] (base_interfaces_demo) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_interfaces_demo/srv/detail/add_ints__type_support_c.cpp.o\x1b[0m\n'}
+[4.778078] (-) TimerEvent: {}
+[4.814832] (base_interfaces_demo) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_interfaces_demo/action/progress__type_support.cpp.o\x1b[0m\n'}
+[4.879209] (-) TimerEvent: {}
+[4.980568] (-) TimerEvent: {}
+[5.081029] (-) TimerEvent: {}
+[5.183040] (-) TimerEvent: {}
+[5.283447] (-) TimerEvent: {}
+[5.351582] (base_interfaces_demo) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_interfaces_demo/action/detail/progress__type_support_c.cpp.o\x1b[0m\n'}
+[5.386323] (-) TimerEvent: {}
+[5.487005] (-) TimerEvent: {}
+[5.590154] (-) TimerEvent: {}
+[5.690912] (-) TimerEvent: {}
+[5.792788] (-) TimerEvent: {}
+[5.893102] (-) TimerEvent: {}
+[5.993504] (-) TimerEvent: {}
+[6.094673] (-) TimerEvent: {}
+[6.166299] (base_interfaces_demo) StdoutLine: {'line': b'[ 40%] \x1b[32m\x1b[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[6.194845] (-) TimerEvent: {}
+[6.295884] (-) TimerEvent: {}
+[6.312930] (base_interfaces_demo) StdoutLine: {'line': b'[ 40%] Built target base_interfaces_demo__rosidl_typesupport_cpp\n'}
+[6.329760] (base_interfaces_demo) StdoutLine: {'line': b'[ 42%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[6.379399] (base_interfaces_demo) StdoutLine: {'line': b'[ 44%] \x1b[32m\x1b[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[6.396224] (-) TimerEvent: {}
+[6.497492] (-) TimerEvent: {}
+[6.601326] (-) TimerEvent: {}
+[6.632230] (base_interfaces_demo) StdoutLine: {'line': b'[ 44%] Built target base_interfaces_demo__rosidl_typesupport_fastrtps_c\n'}
+[6.674906] (base_interfaces_demo) StdoutLine: {'line': b'[ 46%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.703204] (-) TimerEvent: {}
+[6.803561] (-) TimerEvent: {}
+[6.903820] (-) TimerEvent: {}
+[7.004863] (-) TimerEvent: {}
+[7.105386] (-) TimerEvent: {}
+[7.107277] (base_interfaces_demo) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_interfaces_demo/msg/detail/student__type_support.c.o\x1b[0m\n'}
+[7.131217] (base_interfaces_demo) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_interfaces_demo/msg/student__type_support.cpp.o\x1b[0m\n'}
+[7.168130] (base_interfaces_demo) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_interfaces_demo/srv/detail/add_ints__type_support.c.o\x1b[0m\n'}
+[7.206916] (-) TimerEvent: {}
+[7.213352] (base_interfaces_demo) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_interfaces_demo/srv/add_ints__type_support.cpp.o\x1b[0m\n'}
+[7.223254] (base_interfaces_demo) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_interfaces_demo/action/detail/progress__type_support.c.o\x1b[0m\n'}
+[7.294264] (base_interfaces_demo) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking C shared library libbase_interfaces_demo__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[7.304998] (base_interfaces_demo) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_interfaces_demo/action/progress__type_support.cpp.o\x1b[0m\n'}
+[7.307472] (-) TimerEvent: {}
+[7.353554] (base_interfaces_demo) StdoutLine: {'line': b'[ 59%] Built target base_interfaces_demo__rosidl_typesupport_introspection_c\n'}
+[7.380891] (base_interfaces_demo) StdoutLine: {'line': b'[ 61%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[7.404762] (base_interfaces_demo) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_c.so\x1b[0m\n'}
+[7.407949] (-) TimerEvent: {}
+[7.476972] (base_interfaces_demo) StdoutLine: {'line': b'[ 62%] Built target base_interfaces_demo__rosidl_typesupport_c\n'}
+[7.491115] (base_interfaces_demo) StdoutLine: {'line': b'[ 64%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[7.508310] (-) TimerEvent: {}
+[7.610563] (-) TimerEvent: {}
+[7.711113] (-) TimerEvent: {}
+[7.812997] (-) TimerEvent: {}
+[7.918123] (-) TimerEvent: {}
+[8.018754] (-) TimerEvent: {}
+[8.119185] (-) TimerEvent: {}
+[8.142908] (base_interfaces_demo) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_interfaces_demo/msg/detail/student__type_support.cpp.o\x1b[0m\n'}
+[8.221813] (-) TimerEvent: {}
+[8.308143] (base_interfaces_demo) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_interfaces_demo/msg/detail/dds_fastrtps/student__type_support.cpp.o\x1b[0m\n'}
+[8.322230] (-) TimerEvent: {}
+[8.423626] (-) TimerEvent: {}
+[8.524142] (-) TimerEvent: {}
+[8.630360] (-) TimerEvent: {}
+[8.731165] (-) TimerEvent: {}
+[8.812490] (base_interfaces_demo) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_interfaces_demo/srv/detail/add_ints__type_support.cpp.o\x1b[0m\n'}
+[8.831332] (-) TimerEvent: {}
+[8.932199] (-) TimerEvent: {}
+[9.034956] (-) TimerEvent: {}
+[9.101767] (base_interfaces_demo) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_interfaces_demo/srv/detail/dds_fastrtps/add_ints__type_support.cpp.o\x1b[0m\n'}
+[9.136017] (-) TimerEvent: {}
+[9.236495] (-) TimerEvent: {}
+[9.339045] (-) TimerEvent: {}
+[9.439673] (-) TimerEvent: {}
+[9.496014] (base_interfaces_demo) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_interfaces_demo/action/detail/progress__type_support.cpp.o\x1b[0m\n'}
+[9.541869] (-) TimerEvent: {}
+[9.642501] (-) TimerEvent: {}
+[9.743248] (-) TimerEvent: {}
+[9.846350] (-) TimerEvent: {}
+[9.886527] (base_interfaces_demo) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/base_interfaces_demo__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_interfaces_demo/action/detail/dds_fastrtps/progress__type_support.cpp.o\x1b[0m\n'}
+[9.946579] (-) TimerEvent: {}
+[10.049302] (-) TimerEvent: {}
+[10.149661] (-) TimerEvent: {}
+[10.252083] (-) TimerEvent: {}
+[10.353973] (-) TimerEvent: {}
+[10.454854] (-) TimerEvent: {}
+[10.507081] (base_interfaces_demo) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[10.554993] (-) TimerEvent: {}
+[10.655145] (base_interfaces_demo) StdoutLine: {'line': b'[ 77%] Built target base_interfaces_demo__rosidl_typesupport_introspection_cpp\n'}
+[10.655304] (-) TimerEvent: {}
+[10.757051] (-) TimerEvent: {}
+[10.859286] (-) TimerEvent: {}
+[10.959909] (-) TimerEvent: {}
+[11.060403] (-) TimerEvent: {}
+[11.066823] (base_interfaces_demo) StdoutLine: {'line': b'[ 79%] \x1b[32m\x1b[1mLinking CXX shared library libbase_interfaces_demo__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[11.158074] (base_interfaces_demo) StdoutLine: {'line': b'[ 79%] Built target base_interfaces_demo__rosidl_typesupport_fastrtps_cpp\n'}
+[11.160933] (-) TimerEvent: {}
+[11.178330] (base_interfaces_demo) StdoutLine: {'line': b'[ 79%] Built target base_interfaces_demo\n'}
+[11.215954] (base_interfaces_demo) StdoutLine: {'line': b'[ 81%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[11.261307] (-) TimerEvent: {}
+[11.361640] (-) TimerEvent: {}
+[11.461917] (-) TimerEvent: {}
+[11.562480] (-) TimerEvent: {}
+[11.664988] (-) TimerEvent: {}
+[11.765380] (-) TimerEvent: {}
+[11.865824] (-) TimerEvent: {}
+[11.966752] (-) TimerEvent: {}
+[11.967885] (base_interfaces_demo) StdoutLine: {'line': b'[ 81%] Built target base_interfaces_demo__py\n'}
+[12.010609] (base_interfaces_demo) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_py.dir/rosidl_generator_py/base_interfaces_demo/msg/_student_s.c.o\x1b[0m\n'}
+[12.013528] (base_interfaces_demo) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_py.dir/rosidl_generator_py/base_interfaces_demo/srv/_add_ints_s.c.o\x1b[0m\n'}
+[12.068014] (-) TimerEvent: {}
+[12.168702] (-) TimerEvent: {}
+[12.217613] (base_interfaces_demo) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo__rosidl_generator_py.dir/rosidl_generator_py/base_interfaces_demo/action/_progress_s.c.o\x1b[0m\n'}
+[12.269893] (-) TimerEvent: {}
+[12.370590] (-) TimerEvent: {}
+[12.406145] (base_interfaces_demo) StdoutLine: {'line': b'[ 88%] \x1b[32m\x1b[1mLinking C shared library libbase_interfaces_demo__rosidl_generator_py.so\x1b[0m\n'}
+[12.464610] (base_interfaces_demo) StdoutLine: {'line': b'[ 88%] Built target base_interfaces_demo__rosidl_generator_py\n'}
+[12.471074] (-) TimerEvent: {}
+[12.491931] (base_interfaces_demo) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[12.502809] (base_interfaces_demo) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[12.571590] (-) TimerEvent: {}
+[12.659498] (base_interfaces_demo) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[12.671880] (-) TimerEvent: {}
+[12.688822] (base_interfaces_demo) StdoutLine: {'line': b'[ 94%] Built target base_interfaces_demo_s__rosidl_typesupport_fastrtps_c\n'}
+[12.724229] (base_interfaces_demo) StdoutLine: {'line': b'[ 98%] \x1b[32mBuilding C object CMakeFiles/base_interfaces_demo_s__rosidl_typesupport_c.dir/rosidl_generator_py/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[12.725991] (base_interfaces_demo) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[12.771385] (base_interfaces_demo) StdoutLine: {'line': b'[ 98%] Built target base_interfaces_demo_s__rosidl_typesupport_introspection_c\n'}
+[12.772183] (-) TimerEvent: {}
+[12.848276] (base_interfaces_demo) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[12.869112] (base_interfaces_demo) StdoutLine: {'line': b'[100%] Built target base_interfaces_demo_s__rosidl_typesupport_c\n'}
+[12.872391] (-) TimerEvent: {}
+[12.879634] (base_interfaces_demo) CommandEnded: {'returncode': 0}
+[12.884177] (base_interfaces_demo) JobProgress: {'identifier': 'base_interfaces_demo', 'progress': 'install'}
+[12.900256] (base_interfaces_demo) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ubuntu/ws01_plumbing/build/base_interfaces_demo'], 'cwd': '/home/ubuntu/ws01_plumbing/build/base_interfaces_demo', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/ubuntu', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/ubuntu/ws01_plumbing/src', 'TERM_PROGRAM_VERSION': '1.105.1', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2215', 'BUNDLED_DEBUGPY_PATH': '/home/ubuntu/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=ee65398b406be48706da23a168fb1626', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/install:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install:/home/ubuntu/ws_test/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ubuntu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ubuntu/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/scripts/noConfigScripts:/home/ubuntu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand', 'SESSION_MANAGER': 'local/ubuntu:@/tmp/.ICE-unix/2215,unix/ubuntu:/tmp/.ICE-unix/2215', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/f4b2c84f_3dd2_4faf_87b2_e4b5be641cef', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/ubuntu/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-81f4d4735a09fbcf.txt', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'PYTHONSTARTUP': '/home/ubuntu/.config/Code/User/workspaceStorage/871038a8614b84550ee2305c06ad8b34/ms-python.python/pythonrc.py', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XV22E3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-5d75c9900d.sock', 'GNOME_TERMINAL_SERVICE': ':1.105', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_service:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ubuntu/ws01_plumbing/build/base_interfaces_demo', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=ee65398b406be48706da23a168fb1626', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ubuntu/ws01_plumbing/install/py02_service/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/cpp02_python/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/install/cpp02_service:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy'}), 'shell': False}
+[12.912249] (base_interfaces_demo) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.913437] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/ament_index/resource_index/rosidl_interfaces/base_interfaces_demo\n'}
+[12.914238] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/msg/Student.json\n'}
+[12.914886] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/srv/AddInts.json\n'}
+[12.915500] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/action/Progress.json\n'}
+[12.916784] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo\n'}
+[12.916885] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg\n'}
+[12.917195] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_generator_c__visibility_control.h\n'}
+[12.917243] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/student.h\n'}
+[12.917276] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail\n'}
+[12.917302] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__struct.h\n'}
+[12.917329] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__description.c\n'}
+[12.917356] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__functions.c\n'}
+[12.917412] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.h\n'}
+[12.917531] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__functions.h\n'}
+[12.917569] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.c\n'}
+[12.917937] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv\n'}
+[12.917993] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/add_ints.h\n'}
+[12.918784] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail\n'}
+[12.918860] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__functions.h\n'}
+[12.918926] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.c\n'}
+[12.918956] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.h\n'}
+[12.919031] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__functions.c\n'}
+[12.920097] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__struct.h\n'}
+[12.920197] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__description.c\n'}
+[12.920276] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action\n'}
+[12.920354] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail\n'}
+[12.920422] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__description.c\n'}
+[12.921263] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__type_support.h\n'}
+[12.921311] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__type_support.c\n'}
+[12.921342] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__functions.h\n'}
+[12.921382] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__functions.c\n'}
+[12.921906] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__struct.h\n'}
+[12.921945] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/progress.h\n'}
+[12.921973] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/environment/library_path.sh\n'}
+[12.922819] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/environment/library_path.dsv\n'}
+[12.928379] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_c.so\n'}
+[12.928524] (base_interfaces_demo) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_c.so" to ""\n'}
+[12.928620] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo\n'}
+[12.928703] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg\n'}
+[12.930732] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail\n'}
+[12.930800] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_fastrtps_c.h\n'}
+[12.930832] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[12.930861] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv\n'}
+[12.930889] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail\n'}
+[12.930923] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__rosidl_typesupport_fastrtps_c.h\n'}
+[12.930950] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action\n'}
+[12.930978] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail\n'}
+[12.931038] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__rosidl_typesupport_fastrtps_c.h\n'}
+[12.933224] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_c.so\n'}
+[12.933295] (base_interfaces_demo) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[12.933328] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo\n'}
+[12.933379] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg\n'}
+[12.933411] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[12.933440] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail\n'}
+[12.933486] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_introspection_c.h\n'}
+[12.933518] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.c\n'}
+[12.933546] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv\n'}
+[12.933576] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail\n'}
+[12.933601] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__rosidl_typesupport_introspection_c.h\n'}
+[12.933627] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.c\n'}
+[12.933833] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action\n'}
+[12.936779] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail\n'}
+[12.936852] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__type_support.c\n'}
+[12.936889] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__rosidl_typesupport_introspection_c.h\n'}
+[12.936920] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_c.so\n'}
+[12.936949] (base_interfaces_demo) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_c.so" to ""\n'}
+[12.937546] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_c.so\n'}
+[12.937635] (base_interfaces_demo) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_c.so" to ""\n'}
+[12.937677] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo\n'}
+[12.937714] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg\n'}
+[12.937922] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[12.938707] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail\n'}
+[12.938834] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__builder.hpp\n'}
+[12.939498] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__struct.hpp\n'}
+[12.940889] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__traits.hpp\n'}
+[12.940988] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.hpp\n'}
+[12.941293] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/student.hpp\n'}
+[12.941364] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv\n'}
+[12.941677] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail\n'}
+[12.941715] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__traits.hpp\n'}
+[12.941748] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__struct.hpp\n'}
+[12.942484] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__builder.hpp\n'}
+[12.942528] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.hpp\n'}
+[12.942621] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/add_ints.hpp\n'}
+[12.942706] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action\n'}
+[12.942859] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail\n'}
+[12.942900] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__type_support.hpp\n'}
+[12.945017] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__traits.hpp\n'}
+[12.945262] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__struct.hpp\n'}
+[12.945363] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__builder.hpp\n'}
+[12.945453] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/progress.hpp\n'}
+[12.945489] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo\n'}
+[12.945519] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg\n'}
+[12.945548] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[12.945577] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail\n'}
+[12.945607] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.945637] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/dds_fastrtps\n'}
+[12.945665] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv\n'}
+[12.945693] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail\n'}
+[12.945721] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/dds_fastrtps\n'}
+[12.945748] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.945775] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action\n'}
+[12.945824] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail\n'}
+[12.945856] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.945886] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/dds_fastrtps\n'}
+[12.948022] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_cpp.so\n'}
+[12.948098] (base_interfaces_demo) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[12.948135] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo\n'}
+[12.948264] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg\n'}
+[12.948348] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail\n'}
+[12.948820] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.cpp\n'}
+[12.948852] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.948882] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv\n'}
+[12.948910] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail\n'}
+[12.948939] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.948984] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.cpp\n'}
+[12.949015] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action\n'}
+[12.949044] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail\n'}
+[12.949071] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.949104] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__type_support.cpp\n'}
+[12.949351] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_cpp.so\n'}
+[12.949707] (base_interfaces_demo) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[12.950109] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_cpp.so\n'}
+[12.950435] (base_interfaces_demo) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_cpp.so" to ""\n'}
+[12.950506] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/environment/pythonpath.sh\n'}
+[12.950581] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/environment/pythonpath.dsv\n'}
+[12.950724] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info\n'}
+[12.950768] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[12.951078] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[12.953287] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[12.953367] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[12.953416] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo\n'}
+[12.953446] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.so\n'}
+[12.953474] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.so\n'}
+[12.953503] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.so\n'}
+[12.953531] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[12.953558] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg\n'}
+[12.953586] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg/_student_s.c\n'}
+[12.953631] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg/__init__.py\n'}
+[12.953661] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg/_student.py\n'}
+[12.953690] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/__init__.py\n'}
+[12.953719] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_c.c\n'}
+[12.953746] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/srv\n'}
+[12.953774] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/srv/_add_ints.py\n'}
+[12.953802] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/srv/__init__.py\n'}
+[12.953830] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/srv/_add_ints_s.c\n'}
+[12.953864] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/action\n'}
+[12.953889] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/action/_progress_s.c\n'}
+[12.953918] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/action/__init__.py\n'}
+[12.953943] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/action/_progress.py\n'}
+[12.953969] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[12.973990] (-) TimerEvent: {}
+[13.008936] (base_interfaces_demo) StdoutLine: {'line': b"Listing '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo'...\n"}
+[13.009125] (base_interfaces_demo) StdoutLine: {'line': b"Compiling '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/__init__.py'...\n"}
+[13.009165] (base_interfaces_demo) StdoutLine: {'line': b"Listing '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/action'...\n"}
+[13.009199] (base_interfaces_demo) StdoutLine: {'line': b"Compiling '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/action/__init__.py'...\n"}
+[13.009229] (base_interfaces_demo) StdoutLine: {'line': b"Compiling '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/action/_progress.py'...\n"}
+[13.009256] (base_interfaces_demo) StdoutLine: {'line': b"Listing '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg'...\n"}
+[13.009284] (base_interfaces_demo) StdoutLine: {'line': b"Compiling '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg/__init__.py'...\n"}
+[13.009309] (base_interfaces_demo) StdoutLine: {'line': b"Compiling '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg/_student.py'...\n"}
+[13.009336] (base_interfaces_demo) StdoutLine: {'line': b"Listing '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/srv'...\n"}
+[13.009362] (base_interfaces_demo) StdoutLine: {'line': b"Compiling '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/srv/__init__.py'...\n"}
+[13.009389] (base_interfaces_demo) StdoutLine: {'line': b"Compiling '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/srv/_add_ints.py'...\n"}
+[13.019803] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.so\n'}
+[13.020235] (base_interfaces_demo) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[13.020506] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.so\n'}
+[13.021001] (base_interfaces_demo) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[13.021561] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.so\n'}
+[13.021853] (base_interfaces_demo) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.so" to ""\n'}
+[13.022385] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_py.so\n'}
+[13.022931] (base_interfaces_demo) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_py.so" to ""\n'}
+[13.023199] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/msg/Student.idl\n'}
+[13.023398] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/srv/AddInts.idl\n'}
+[13.023610] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/action/Progress.idl\n'}
+[13.023886] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/msg/Student.msg\n'}
+[13.024872] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/srv/AddInts.srv\n'}
+[13.026794] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/action/Progress.action\n'}
+[13.027190] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/ament_index/resource_index/package_run_dependencies/base_interfaces_demo\n'}
+[13.029885] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/ament_index/resource_index/parent_prefix_path/base_interfaces_demo\n'}
+[13.030350] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/environment/ament_prefix_path.sh\n'}
+[13.030413] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/environment/ament_prefix_path.dsv\n'}
+[13.030514] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/environment/path.sh\n'}
+[13.030564] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/environment/path.dsv\n'}
+[13.030596] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.bash\n'}
+[13.030625] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.sh\n'}
+[13.030655] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.zsh\n'}
+[13.030685] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.dsv\n'}
+[13.030711] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/package.dsv\n'}
+[13.031322] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/ament_index/resource_index/packages/base_interfaces_demo\n'}
+[13.031397] (base_interfaces_demo) StdoutLine: {'line': b'-- Old export file "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cExport.cmake" will be replaced.  Removing files [/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cExport-noconfig.cmake].\n'}
+[13.031476] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cExport.cmake\n'}
+[13.031509] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cExport-noconfig.cmake\n'}
+[13.033588] (base_interfaces_demo) StdoutLine: {'line': b'-- Old export file "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cExport.cmake" will be replaced.  Removing files [/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cExport-noconfig.cmake].\n'}
+[13.033681] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[13.033717] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[13.033749] (base_interfaces_demo) StdoutLine: {'line': b'-- Old export file "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cExport.cmake" will be replaced.  Removing files [/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cExport-noconfig.cmake].\n'}
+[13.033805] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cExport.cmake\n'}
+[13.034917] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[13.034994] (base_interfaces_demo) StdoutLine: {'line': b'-- Old export file "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cExport.cmake" will be replaced.  Removing files [/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cExport-noconfig.cmake].\n'}
+[13.035034] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cExport.cmake\n'}
+[13.035154] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[13.035501] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cppExport.cmake\n'}
+[13.036090] (base_interfaces_demo) StdoutLine: {'line': b'-- Old export file "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cppExport.cmake" will be replaced.  Removing files [/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake].\n'}
+[13.036235] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[13.036572] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[13.037464] (base_interfaces_demo) StdoutLine: {'line': b'-- Old export file "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cppExport.cmake" will be replaced.  Removing files [/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cppExport-noconfig.cmake].\n'}
+[13.037541] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[13.037592] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[13.039142] (base_interfaces_demo) StdoutLine: {'line': b'-- Old export file "/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cppExport.cmake" will be replaced.  Removing files [/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cppExport-noconfig.cmake].\n'}
+[13.039231] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cppExport.cmake\n'}
+[13.039508] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[13.041164] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_pyExport.cmake\n'}
+[13.041454] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_pyExport-noconfig.cmake\n'}
+[13.041624] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake-extras.cmake\n'}
+[13.042099] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[13.044953] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[13.045085] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[13.045121] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[13.045902] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[13.046068] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[13.046106] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demoConfig.cmake\n'}
+[13.046138] (base_interfaces_demo) StdoutLine: {'line': b'-- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demoConfig-version.cmake\n'}
+[13.046167] (base_interfaces_demo) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/package.xml\n'}
+[13.050729] (base_interfaces_demo) CommandEnded: {'returncode': 0}
+[13.074126] (-) TimerEvent: {}
+[13.077953] (base_interfaces_demo) JobEnded: {'identifier': 'base_interfaces_demo', 'rc': 0}
+[13.078839] (-) EventReactorShutdown: {}

@@ -1,0 +1,28 @@
+[0.011s] Invoking command in '/home/ubuntu/ws01_plumbing/build/cpp04_param': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/py03_action:/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ubuntu/ws01_plumbing/build/cpp04_param -- -j2 -l2
+[0.137s] [ 25%] [32mBuilding CXX object CMakeFiles/param_server.dir/src/param_server.cpp.o[0m
+[0.149s] [ 75%] Built target param_client
+[7.783s] [100%] [32m[1mLinking CXX executable param_server[0m
+[7.999s] [100%] Built target param_server
+[8.051s] Invoked command in '/home/ubuntu/ws01_plumbing/build/cpp04_param' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/py03_action:/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ubuntu/ws01_plumbing/build/cpp04_param -- -j2 -l2
+[8.083s] Invoking command in '/home/ubuntu/ws01_plumbing/build/cpp04_param': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/py03_action:/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ubuntu/ws01_plumbing/build/cpp04_param
+[8.106s] -- Install configuration: ""
+[8.107s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/lib/cpp04_param/param_server
+[8.109s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/cpp04_param/lib/cpp04_param/param_server" to ""
+[8.110s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/lib/cpp04_param/param_client
+[8.111s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/cpp04_param/lib/cpp04_param/param_client" to ""
+[8.112s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/ament_index/resource_index/package_run_dependencies/cpp04_param
+[8.113s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/ament_index/resource_index/parent_prefix_path/cpp04_param
+[8.114s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/ament_prefix_path.sh
+[8.115s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/ament_prefix_path.dsv
+[8.115s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/path.sh
+[8.115s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/path.dsv
+[8.115s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.bash
+[8.115s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.sh
+[8.116s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.zsh
+[8.116s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.dsv
+[8.116s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/package.dsv
+[8.117s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/ament_index/resource_index/packages/cpp04_param
+[8.117s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/cmake/cpp04_paramConfig.cmake
+[8.118s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/cmake/cpp04_paramConfig-version.cmake
+[8.121s] -- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/package.xml
+[8.123s] Invoked command in '/home/ubuntu/ws01_plumbing/build/cpp04_param' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/py03_action:/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ubuntu/ws01_plumbing/build/cpp04_param

@@ -1,0 +1,32 @@
+[0.012s] Invoking command in '/home/ubuntu/ws01_plumbing/build/cpp03_action': CMAKE_PREFIX_PATH=/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/cpp02_service:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py02_service/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/cpp02_python/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/ubuntu/ws01_plumbing/build/cpp03_action -- -j2 -l2
+[0.035s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.217s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.252s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.261s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.274s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.286s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.354s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.356s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.407s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.482s] -- Found rclcpp_action: 28.1.12 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[0.524s] -- Found base_interfaces_demo: 0.0.0 (/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake)
+[0.564s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.687s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.688s] -- Configured cppcheck include dirs: 
+[0.688s] -- Configured cppcheck exclude dirs and/or files: 
+[0.691s] -- Added test 'lint_cmake' to check CMake code style
+[0.694s] -- Added test 'uncrustify' to check C / C++ code style
+[0.694s] -- Configured uncrustify additional arguments: 
+[0.694s] -- Added test 'xmllint' to check XML markup files
+[0.695s] -- Configuring done (0.7s)
+[0.722s] -- Generating done (0.0s)
+[0.729s] -- Build files have been written to: /home/ubuntu/ws01_plumbing/build/cpp03_action
+[0.777s] [ 25%] [32m[1mLinking CXX executable cpp03_action_client[0m
+[0.778s] [ 75%] Built target cpp03_action_server
+[0.891s] /usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':
+[0.891s] (.text+0x1b): undefined reference to `main'
+[0.894s] collect2: error: ld returned 1 exit status
+[0.895s] gmake[2]: *** [CMakeFiles/cpp03_action_client.dir/build.make:195: cpp03_action_client] Error 1
+[0.895s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/cpp03_action_client.dir/all] Error 2
+[0.897s] gmake: *** [Makefile:146: all] Error 2
+[0.897s] Invoked command in '/home/ubuntu/ws01_plumbing/build/cpp03_action' returned '2': CMAKE_PREFIX_PATH=/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/cpp02_service:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py02_service/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/cpp02_python/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/ubuntu/ws01_plumbing/build/cpp03_action -- -j2 -l2

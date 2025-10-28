@@ -1,0 +1,230 @@
+[0.000000] (-) TimerEvent: {}
+[0.000701] (-) JobUnselected: {'identifier': 'base_interfaces_demo'}
+[0.000732] (-) JobUnselected: {'identifier': 'py01_topic'}
+[0.000743] (cpp01_topic) JobQueued: {'identifier': 'cpp01_topic', 'dependencies': OrderedDict({'base_interfaces_demo': '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo'})}
+[0.000755] (cpp01_topic) JobStarted: {'identifier': 'cpp01_topic'}
+[0.008725] (cpp01_topic) JobProgress: {'identifier': 'cpp01_topic', 'progress': 'cmake'}
+[0.008786] (cpp01_topic) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/ws01_plumbing/src/cpp01_topic', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/ws01_plumbing/install/cpp01_topic'], 'cwd': '/home/ubuntu/ws01_plumbing/build/cpp01_topic', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/ubuntu', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/ubuntu/ws01_plumbing/src', 'TERM_PROGRAM_VERSION': '1.105.1', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2215', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=ee65398b406be48706da23a168fb1626', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install:/home/ubuntu/ws01_plumbing/install:/home/ubuntu/ws_test/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ubuntu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ubuntu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand', 'SESSION_MANAGER': 'local/ubuntu:@/tmp/.ICE-unix/2215,unix/ubuntu:/tmp/.ICE-unix/2215', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/f4b2c84f_3dd2_4faf_87b2_e4b5be641cef', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XV22E3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-5d75c9900d.sock', 'GNOME_TERMINAL_SERVICE': ':1.105', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/py01:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ubuntu/ws01_plumbing/build/cpp01_topic', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=ee65398b406be48706da23a168fb1626', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/py01:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy'}), 'shell': False}
+[0.022778] (cpp01_topic) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099998] (-) TimerEvent: {}
+[0.179495] (cpp01_topic) StdoutLine: {'line': b'-- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.195713] (cpp01_topic) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.200322] (-) TimerEvent: {}
+[0.201017] (cpp01_topic) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.212304] (cpp01_topic) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.229988] (cpp01_topic) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.287955] (cpp01_topic) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.289661] (cpp01_topic) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.300667] (-) TimerEvent: {}
+[0.344332] (cpp01_topic) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.396682] (cpp01_topic) StdoutLine: {'line': b'-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[0.400790] (-) TimerEvent: {}
+[0.405078] (cpp01_topic) StdoutLine: {'line': b'-- Found base_interfaces_demo: 0.0.0 (/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/share/base_interfaces_demo/cmake)\n'}
+[0.424702] (cpp01_topic) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[0.493085] (cpp01_topic) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[0.493347] (cpp01_topic) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[0.493857] (cpp01_topic) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[0.493912] (cpp01_topic) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.494461] (cpp01_topic) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[0.494538] (cpp01_topic) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[0.494893] (cpp01_topic) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.496689] (cpp01_topic) StdoutLine: {'line': b'-- Configuring done (0.5s)\n'}
+[0.500909] (-) TimerEvent: {}
+[0.510233] (cpp01_topic) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[0.513995] (cpp01_topic) StdoutLine: {'line': b'-- Build files have been written to: /home/ubuntu/ws01_plumbing/build/cpp01_topic\n'}
+[0.518834] (cpp01_topic) CommandEnded: {'returncode': 0}
+[0.520907] (cpp01_topic) JobProgress: {'identifier': 'cpp01_topic', 'progress': 'build'}
+[0.520925] (cpp01_topic) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ubuntu/ws01_plumbing/build/cpp01_topic', '--', '-j2', '-l2'], 'cwd': '/home/ubuntu/ws01_plumbing/build/cpp01_topic', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/ubuntu', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/ubuntu/ws01_plumbing/src', 'TERM_PROGRAM_VERSION': '1.105.1', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2215', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=ee65398b406be48706da23a168fb1626', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install:/home/ubuntu/ws01_plumbing/install:/home/ubuntu/ws_test/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ubuntu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ubuntu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand', 'SESSION_MANAGER': 'local/ubuntu:@/tmp/.ICE-unix/2215,unix/ubuntu:/tmp/.ICE-unix/2215', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/f4b2c84f_3dd2_4faf_87b2_e4b5be641cef', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XV22E3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-5d75c9900d.sock', 'GNOME_TERMINAL_SERVICE': ':1.105', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/py01:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ubuntu/ws01_plumbing/build/cpp01_topic', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=ee65398b406be48706da23a168fb1626', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/py01:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy'}), 'shell': False}
+[0.562458] (cpp01_topic) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding CXX object CMakeFiles/listener_demo01.dir/src/listener_demo01.cpp.o\x1b[0m\n'}
+[0.565409] (cpp01_topic) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/talker_demo01.dir/src/talker_demo01.cpp.o\x1b[0m\n'}
+[0.601182] (-) TimerEvent: {}
+[0.703014] (-) TimerEvent: {}
+[0.804256] (-) TimerEvent: {}
+[0.904668] (-) TimerEvent: {}
+[1.004993] (-) TimerEvent: {}
+[1.106232] (-) TimerEvent: {}
+[1.206753] (-) TimerEvent: {}
+[1.307095] (-) TimerEvent: {}
+[1.409772] (-) TimerEvent: {}
+[1.510074] (-) TimerEvent: {}
+[1.611227] (-) TimerEvent: {}
+[1.713678] (-) TimerEvent: {}
+[1.817245] (-) TimerEvent: {}
+[1.918223] (-) TimerEvent: {}
+[2.023237] (-) TimerEvent: {}
+[2.123828] (-) TimerEvent: {}
+[2.224298] (-) TimerEvent: {}
+[2.326582] (-) TimerEvent: {}
+[2.426947] (-) TimerEvent: {}
+[2.527264] (-) TimerEvent: {}
+[2.627984] (-) TimerEvent: {}
+[2.729417] (-) TimerEvent: {}
+[2.829718] (-) TimerEvent: {}
+[2.930434] (-) TimerEvent: {}
+[3.032844] (-) TimerEvent: {}
+[3.133457] (-) TimerEvent: {}
+[3.234022] (-) TimerEvent: {}
+[3.335345] (-) TimerEvent: {}
+[3.437646] (-) TimerEvent: {}
+[3.539261] (-) TimerEvent: {}
+[3.640561] (-) TimerEvent: {}
+[3.742283] (-) TimerEvent: {}
+[3.842597] (-) TimerEvent: {}
+[3.943439] (-) TimerEvent: {}
+[4.046241] (-) TimerEvent: {}
+[4.150852] (-) TimerEvent: {}
+[4.253828] (-) TimerEvent: {}
+[4.355189] (-) TimerEvent: {}
+[4.456186] (-) TimerEvent: {}
+[4.557571] (-) TimerEvent: {}
+[4.658938] (-) TimerEvent: {}
+[4.764746] (-) TimerEvent: {}
+[4.867263] (-) TimerEvent: {}
+[4.973288] (-) TimerEvent: {}
+[5.081874] (-) TimerEvent: {}
+[5.186627] (-) TimerEvent: {}
+[5.295153] (-) TimerEvent: {}
+[5.402885] (-) TimerEvent: {}
+[5.503351] (-) TimerEvent: {}
+[5.605354] (-) TimerEvent: {}
+[5.707219] (-) TimerEvent: {}
+[5.811935] (-) TimerEvent: {}
+[5.913017] (-) TimerEvent: {}
+[6.013349] (-) TimerEvent: {}
+[6.113679] (-) TimerEvent: {}
+[6.214012] (-) TimerEvent: {}
+[6.314331] (-) TimerEvent: {}
+[6.414645] (-) TimerEvent: {}
+[6.514968] (-) TimerEvent: {}
+[6.537595] (cpp01_topic) StdoutLine: {'line': b'[ 37%] \x1b[32m\x1b[1mLinking CXX executable talker_demo01\x1b[0m\n'}
+[6.615308] (-) TimerEvent: {}
+[6.716238] (-) TimerEvent: {}
+[6.753447] (cpp01_topic) StdoutLine: {'line': b'[ 37%] Built target talker_demo01\n'}
+[6.778501] (cpp01_topic) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/talker_stu.dir/src/talker_stu.cpp.o\x1b[0m\n'}
+[6.816561] (-) TimerEvent: {}
+[6.918722] (-) TimerEvent: {}
+[7.019095] (-) TimerEvent: {}
+[7.119430] (-) TimerEvent: {}
+[7.219738] (-) TimerEvent: {}
+[7.320245] (-) TimerEvent: {}
+[7.421379] (-) TimerEvent: {}
+[7.522172] (-) TimerEvent: {}
+[7.623483] (-) TimerEvent: {}
+[7.723858] (-) TimerEvent: {}
+[7.825266] (-) TimerEvent: {}
+[7.925505] (-) TimerEvent: {}
+[8.025816] (-) TimerEvent: {}
+[8.126261] (-) TimerEvent: {}
+[8.227964] (-) TimerEvent: {}
+[8.328293] (-) TimerEvent: {}
+[8.428576] (-) TimerEvent: {}
+[8.529932] (-) TimerEvent: {}
+[8.630279] (-) TimerEvent: {}
+[8.731572] (-) TimerEvent: {}
+[8.831865] (-) TimerEvent: {}
+[8.932231] (-) TimerEvent: {}
+[9.037476] (-) TimerEvent: {}
+[9.142566] (-) TimerEvent: {}
+[9.243855] (-) TimerEvent: {}
+[9.344115] (-) TimerEvent: {}
+[9.446297] (-) TimerEvent: {}
+[9.546641] (-) TimerEvent: {}
+[9.647356] (-) TimerEvent: {}
+[9.749737] (-) TimerEvent: {}
+[9.850065] (-) TimerEvent: {}
+[9.950395] (-) TimerEvent: {}
+[9.962173] (cpp01_topic) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX executable listener_demo01\x1b[0m\n'}
+[10.052339] (-) TimerEvent: {}
+[10.152673] (-) TimerEvent: {}
+[10.242179] (cpp01_topic) StdoutLine: {'line': b'[ 62%] Built target listener_demo01\n'}
+[10.252841] (-) TimerEvent: {}
+[10.253858] (cpp01_topic) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/listener_stu.dir/src/listener_stu.cpp.o\x1b[0m\n'}
+[10.353438] (-) TimerEvent: {}
+[10.454290] (-) TimerEvent: {}
+[10.556767] (-) TimerEvent: {}
+[10.657068] (-) TimerEvent: {}
+[10.758236] (-) TimerEvent: {}
+[10.858522] (-) TimerEvent: {}
+[10.950443] (cpp01_topic) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking CXX executable talker_stu\x1b[0m\n'}
+[10.961283] (-) TimerEvent: {}
+[11.064431] (-) TimerEvent: {}
+[11.164882] (-) TimerEvent: {}
+[11.244778] (cpp01_topic) StdoutLine: {'line': b'[ 87%] Built target talker_stu\n'}
+[11.265097] (-) TimerEvent: {}
+[11.365947] (-) TimerEvent: {}
+[11.466823] (-) TimerEvent: {}
+[11.567580] (-) TimerEvent: {}
+[11.668355] (-) TimerEvent: {}
+[11.769773] (-) TimerEvent: {}
+[11.870539] (-) TimerEvent: {}
+[11.971138] (-) TimerEvent: {}
+[12.072170] (-) TimerEvent: {}
+[12.173022] (-) TimerEvent: {}
+[12.273852] (-) TimerEvent: {}
+[12.374659] (-) TimerEvent: {}
+[12.475490] (-) TimerEvent: {}
+[12.576346] (-) TimerEvent: {}
+[12.678151] (-) TimerEvent: {}
+[12.778884] (-) TimerEvent: {}
+[12.880328] (-) TimerEvent: {}
+[12.981287] (-) TimerEvent: {}
+[13.081909] (-) TimerEvent: {}
+[13.182394] (-) TimerEvent: {}
+[13.283377] (-) TimerEvent: {}
+[13.384774] (-) TimerEvent: {}
+[13.485664] (-) TimerEvent: {}
+[13.586598] (-) TimerEvent: {}
+[13.687371] (-) TimerEvent: {}
+[13.787998] (-) TimerEvent: {}
+[13.889353] (-) TimerEvent: {}
+[13.990750] (-) TimerEvent: {}
+[14.092062] (-) TimerEvent: {}
+[14.192844] (-) TimerEvent: {}
+[14.294712] (-) TimerEvent: {}
+[14.395019] (-) TimerEvent: {}
+[14.495635] (-) TimerEvent: {}
+[14.596711] (-) TimerEvent: {}
+[14.697341] (-) TimerEvent: {}
+[14.797837] (-) TimerEvent: {}
+[14.898716] (-) TimerEvent: {}
+[14.999535] (-) TimerEvent: {}
+[15.100334] (-) TimerEvent: {}
+[15.202223] (-) TimerEvent: {}
+[15.302993] (-) TimerEvent: {}
+[15.403756] (-) TimerEvent: {}
+[15.504640] (-) TimerEvent: {}
+[15.564765] (cpp01_topic) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable listener_stu\x1b[0m\n'}
+[15.605057] (-) TimerEvent: {}
+[15.705874] (-) TimerEvent: {}
+[15.726424] (cpp01_topic) StdoutLine: {'line': b'[100%] Built target listener_stu\n'}
+[15.753098] (cpp01_topic) CommandEnded: {'returncode': 0}
+[15.756562] (cpp01_topic) JobProgress: {'identifier': 'cpp01_topic', 'progress': 'install'}
+[15.765952] (cpp01_topic) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ubuntu/ws01_plumbing/build/cpp01_topic'], 'cwd': '/home/ubuntu/ws01_plumbing/build/cpp01_topic', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/ubuntu', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/ubuntu/ws01_plumbing/src', 'TERM_PROGRAM_VERSION': '1.105.1', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2215', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=ee65398b406be48706da23a168fb1626', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install:/home/ubuntu/ws01_plumbing/install:/home/ubuntu/ws_test/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ubuntu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ubuntu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand', 'SESSION_MANAGER': 'local/ubuntu:@/tmp/.ICE-unix/2215,unix/ubuntu:/tmp/.ICE-unix/2215', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/f4b2c84f_3dd2_4faf_87b2_e4b5be641cef', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XV22E3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-5d75c9900d.sock', 'GNOME_TERMINAL_SERVICE': ':1.105', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/py01:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ubuntu/ws01_plumbing/build/cpp01_topic', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=ee65398b406be48706da23a168fb1626', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/py01:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy'}), 'shell': False}
+[15.772790] (cpp01_topic) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[15.773238] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/lib/cpp01_topic/talker_demo01\n'}
+[15.774139] (cpp01_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/cpp01_topic/lib/cpp01_topic/talker_demo01" to ""\n'}
+[15.774471] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/lib/cpp01_topic/listener_demo01\n'}
+[15.777043] (cpp01_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/cpp01_topic/lib/cpp01_topic/listener_demo01" to ""\n'}
+[15.777250] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/lib/cpp01_topic/listener_stu\n'}
+[15.780219] (cpp01_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/cpp01_topic/lib/cpp01_topic/listener_stu" to ""\n'}
+[15.780428] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/lib/cpp01_topic/talker_stu\n'}
+[15.781295] (cpp01_topic) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/cpp01_topic/lib/cpp01_topic/talker_stu" to ""\n'}
+[15.781553] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/share/ament_index/resource_index/package_run_dependencies/cpp01_topic\n'}
+[15.781729] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/share/ament_index/resource_index/parent_prefix_path/cpp01_topic\n'}
+[15.784292] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/environment/ament_prefix_path.sh\n'}
+[15.784650] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/environment/ament_prefix_path.dsv\n'}
+[15.784827] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/environment/path.sh\n'}
+[15.785010] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/environment/path.dsv\n'}
+[15.785162] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/local_setup.bash\n'}
+[15.785317] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/local_setup.sh\n'}
+[15.785455] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/local_setup.zsh\n'}
+[15.785597] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/local_setup.dsv\n'}
+[15.785637] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/package.dsv\n'}
+[15.785805] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/share/ament_index/resource_index/packages/cpp01_topic\n'}
+[15.785944] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/cmake/cpp01_topicConfig.cmake\n'}
+[15.786044] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/cmake/cpp01_topicConfig-version.cmake\n'}
+[15.786152] (cpp01_topic) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp01_topic/share/cpp01_topic/package.xml\n'}
+[15.792554] (cpp01_topic) CommandEnded: {'returncode': 0}
+[15.806329] (-) TimerEvent: {}
+[15.814519] (cpp01_topic) JobEnded: {'identifier': 'cpp01_topic', 'rc': 0}
+[15.815304] (-) EventReactorShutdown: {}

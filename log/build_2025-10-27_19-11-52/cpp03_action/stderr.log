@@ -1,0 +1,32 @@
+[33mCMake Warning (dev) at CMakeLists.txt:15 (add_executable):
+  Policy CMP0115 is not set: Source file extensions must be explicit.  Run
+  "cmake --help-policy CMP0115" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  File:
+
+    /home/ubuntu/ws01_plumbing/src/cpp03_action/src/cpp03_action_client.cpp
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+[33mCMake Warning (dev) at CMakeLists.txt:16 (add_executable):
+  Policy CMP0115 is not set: Source file extensions must be explicit.  Run
+  "cmake --help-policy CMP0115" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  File:
+
+    /home/ubuntu/ws01_plumbing/src/cpp03_action/src/cpp03_action_server.cpp
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+/usr/bin/ld/usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':
+(.text+0x1b): undefined reference to `main'
+: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':
+(.text+0x1b): undefined reference to `main'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/cpp03_action_client.dir/build.make:195: cpp03_action_client] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/cpp03_action_client.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/cpp03_action_server.dir/build.make:195: cpp03_action_server] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/cpp03_action_server.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

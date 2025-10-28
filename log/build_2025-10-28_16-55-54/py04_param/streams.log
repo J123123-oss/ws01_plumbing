@@ -1,0 +1,25 @@
+[0.877s] Invoking command in '/home/ubuntu/ws01_plumbing/src/py04_param': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ws01_plumbing/build/py04_param/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ws01_plumbing/install/py04_param/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py04_param build --build-base /home/ubuntu/ws01_plumbing/build/py04_param/build install --record /home/ubuntu/ws01_plumbing/build/py04_param/install.log --single-version-externally-managed install_data
+[1.039s] running egg_info
+[1.047s] writing ../../build/py04_param/py04_param.egg-info/PKG-INFO
+[1.048s] writing dependency_links to ../../build/py04_param/py04_param.egg-info/dependency_links.txt
+[1.048s] writing entry points to ../../build/py04_param/py04_param.egg-info/entry_points.txt
+[1.049s] writing requirements to ../../build/py04_param/py04_param.egg-info/requires.txt
+[1.049s] writing top-level names to ../../build/py04_param/py04_param.egg-info/top_level.txt
+[1.071s] reading manifest file '../../build/py04_param/py04_param.egg-info/SOURCES.txt'
+[1.072s] writing manifest file '../../build/py04_param/py04_param.egg-info/SOURCES.txt'
+[1.073s] running build
+[1.073s] running build_py
+[1.074s] copying py04_param/param_client.py -> /home/ubuntu/ws01_plumbing/build/py04_param/build/lib/py04_param
+[1.074s] running install
+[1.079s] running install_lib
+[1.089s] copying /home/ubuntu/ws01_plumbing/build/py04_param/build/lib/py04_param/param_client.py -> /home/ubuntu/ws01_plumbing/install/py04_param/lib/python3.12/site-packages/py04_param
+[1.090s] byte-compiling /home/ubuntu/ws01_plumbing/install/py04_param/lib/python3.12/site-packages/py04_param/param_client.py to param_client.cpython-312.pyc
+[1.091s] running install_data
+[1.093s] running install_egg_info
+[1.102s] removing '/home/ubuntu/ws01_plumbing/install/py04_param/lib/python3.12/site-packages/py04_param-0.0.0-py3.12.egg-info' (and everything under it)
+[1.102s] Copying ../../build/py04_param/py04_param.egg-info to /home/ubuntu/ws01_plumbing/install/py04_param/lib/python3.12/site-packages/py04_param-0.0.0-py3.12.egg-info
+[1.102s] running install_scripts
+[1.168s] Installing param_client script to /home/ubuntu/ws01_plumbing/install/py04_param/lib/py04_param
+[1.169s] Installing param_server script to /home/ubuntu/ws01_plumbing/install/py04_param/lib/py04_param
+[1.170s] writing list of installed files to '/home/ubuntu/ws01_plumbing/build/py04_param/install.log'
+[1.191s] Invoked command in '/home/ubuntu/ws01_plumbing/src/py04_param' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ws01_plumbing/build/py04_param/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ws01_plumbing/install/py04_param/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py04_param build --build-base /home/ubuntu/ws01_plumbing/build/py04_param/build install --record /home/ubuntu/ws01_plumbing/build/py04_param/install.log --single-version-externally-managed install_data

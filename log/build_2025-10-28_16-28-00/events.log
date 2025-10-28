@@ -1,0 +1,124 @@
+[0.000000] (-) TimerEvent: {}
+[0.000385] (-) JobUnselected: {'identifier': 'base_interfaces_demo'}
+[0.000513] (-) JobUnselected: {'identifier': 'cpp01_topic'}
+[0.000525] (-) JobUnselected: {'identifier': 'cpp02_service'}
+[0.000532] (-) JobUnselected: {'identifier': 'cpp03_action'}
+[0.000538] (-) JobUnselected: {'identifier': 'cpp04_action_1'}
+[0.000543] (-) JobUnselected: {'identifier': 'py01_topic'}
+[0.000548] (-) JobUnselected: {'identifier': 'py02_service'}
+[0.000553] (-) JobUnselected: {'identifier': 'py03_action'}
+[0.000557] (-) JobUnselected: {'identifier': 'py04_param'}
+[0.000564] (cpp04_param) JobQueued: {'identifier': 'cpp04_param', 'dependencies': OrderedDict()}
+[0.000572] (cpp04_param) JobStarted: {'identifier': 'cpp04_param'}
+[0.008796] (cpp04_param) JobProgress: {'identifier': 'cpp04_param', 'progress': 'cmake'}
+[0.009297] (cpp04_param) JobProgress: {'identifier': 'cpp04_param', 'progress': 'build'}
+[0.010675] (cpp04_param) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ubuntu/ws01_plumbing/build/cpp04_param', '--', '-j2', '-l2'], 'cwd': '/home/ubuntu/ws01_plumbing/build/cpp04_param', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/ubuntu', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/ubuntu', 'TERM_PROGRAM_VERSION': '1.105.1', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2215', 'BUNDLED_DEBUGPY_PATH': '/home/ubuntu/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=ee65398b406be48706da23a168fb1626', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/install:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install:/home/ubuntu/ws_test/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ubuntu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ubuntu/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/scripts/noConfigScripts:/home/ubuntu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand', 'SESSION_MANAGER': 'local/ubuntu:@/tmp/.ICE-unix/2215,unix/ubuntu:/tmp/.ICE-unix/2215', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/f4b2c84f_3dd2_4faf_87b2_e4b5be641cef', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/ubuntu/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-81f4d4735a09fbcf.txt', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'PYTHONSTARTUP': '/home/ubuntu/.config/Code/User/workspaceStorage/871038a8614b84550ee2305c06ad8b34/ms-python.python/pythonrc.py', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XV22E3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-5d75c9900d.sock', 'GNOME_TERMINAL_SERVICE': ':1.105', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/install/py03_action:/home/ubuntu/ws01_plumbing/install/cpp03_action:/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_service:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ubuntu/ws01_plumbing/build/cpp04_param', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=ee65398b406be48706da23a168fb1626', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ubuntu/ws01_plumbing/install/py03_action/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py02_service/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/cpp02_python/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/install/cpp03_action:/home/ubuntu/ws01_plumbing/install/cpp02_service:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/ubuntu/ws01_plumbing/install/py03_action:/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy'}), 'shell': False}
+[0.100464] (-) TimerEvent: {}
+[0.137617] (cpp04_param) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/param_server.dir/src/param_server.cpp.o\x1b[0m\n'}
+[0.149046] (cpp04_param) StdoutLine: {'line': b'[ 75%] Built target param_client\n'}
+[0.200610] (-) TimerEvent: {}
+[0.301852] (-) TimerEvent: {}
+[0.402445] (-) TimerEvent: {}
+[0.504560] (-) TimerEvent: {}
+[0.605579] (-) TimerEvent: {}
+[0.706912] (-) TimerEvent: {}
+[0.807766] (-) TimerEvent: {}
+[0.909271] (-) TimerEvent: {}
+[1.009663] (-) TimerEvent: {}
+[1.110134] (-) TimerEvent: {}
+[1.210578] (-) TimerEvent: {}
+[1.321227] (-) TimerEvent: {}
+[1.421509] (-) TimerEvent: {}
+[1.524503] (-) TimerEvent: {}
+[1.627160] (-) TimerEvent: {}
+[1.761439] (-) TimerEvent: {}
+[1.873673] (-) TimerEvent: {}
+[1.975778] (-) TimerEvent: {}
+[2.084240] (-) TimerEvent: {}
+[2.189235] (-) TimerEvent: {}
+[2.292207] (-) TimerEvent: {}
+[2.394835] (-) TimerEvent: {}
+[2.495336] (-) TimerEvent: {}
+[2.601616] (-) TimerEvent: {}
+[2.702057] (-) TimerEvent: {}
+[2.804540] (-) TimerEvent: {}
+[2.906023] (-) TimerEvent: {}
+[3.006392] (-) TimerEvent: {}
+[3.109951] (-) TimerEvent: {}
+[3.218543] (-) TimerEvent: {}
+[3.319281] (-) TimerEvent: {}
+[3.421822] (-) TimerEvent: {}
+[3.523637] (-) TimerEvent: {}
+[3.627614] (-) TimerEvent: {}
+[3.728285] (-) TimerEvent: {}
+[3.828721] (-) TimerEvent: {}
+[3.936557] (-) TimerEvent: {}
+[4.044677] (-) TimerEvent: {}
+[4.150466] (-) TimerEvent: {}
+[4.250755] (-) TimerEvent: {}
+[4.351255] (-) TimerEvent: {}
+[4.452473] (-) TimerEvent: {}
+[4.553973] (-) TimerEvent: {}
+[4.659843] (-) TimerEvent: {}
+[4.761193] (-) TimerEvent: {}
+[4.874354] (-) TimerEvent: {}
+[4.975582] (-) TimerEvent: {}
+[5.081839] (-) TimerEvent: {}
+[5.182550] (-) TimerEvent: {}
+[5.283269] (-) TimerEvent: {}
+[5.386479] (-) TimerEvent: {}
+[5.487154] (-) TimerEvent: {}
+[5.589871] (-) TimerEvent: {}
+[5.694257] (-) TimerEvent: {}
+[5.798495] (-) TimerEvent: {}
+[5.899942] (-) TimerEvent: {}
+[6.000424] (-) TimerEvent: {}
+[6.104687] (-) TimerEvent: {}
+[6.212479] (-) TimerEvent: {}
+[6.313500] (-) TimerEvent: {}
+[6.413952] (-) TimerEvent: {}
+[6.514311] (-) TimerEvent: {}
+[6.614931] (-) TimerEvent: {}
+[6.716081] (-) TimerEvent: {}
+[6.818954] (-) TimerEvent: {}
+[6.919406] (-) TimerEvent: {}
+[7.021514] (-) TimerEvent: {}
+[7.121918] (-) TimerEvent: {}
+[7.222214] (-) TimerEvent: {}
+[7.322693] (-) TimerEvent: {}
+[7.424485] (-) TimerEvent: {}
+[7.525293] (-) TimerEvent: {}
+[7.626874] (-) TimerEvent: {}
+[7.728141] (-) TimerEvent: {}
+[7.779158] (cpp04_param) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable param_server\x1b[0m\n'}
+[7.828324] (-) TimerEvent: {}
+[7.930394] (-) TimerEvent: {}
+[7.999155] (cpp04_param) StdoutLine: {'line': b'[100%] Built target param_server\n'}
+[8.030543] (-) TimerEvent: {}
+[8.048484] (cpp04_param) CommandEnded: {'returncode': 0}
+[8.060361] (cpp04_param) JobProgress: {'identifier': 'cpp04_param', 'progress': 'install'}
+[8.083496] (cpp04_param) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ubuntu/ws01_plumbing/build/cpp04_param'], 'cwd': '/home/ubuntu/ws01_plumbing/build/cpp04_param', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/ubuntu', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/ubuntu', 'TERM_PROGRAM_VERSION': '1.105.1', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2215', 'BUNDLED_DEBUGPY_PATH': '/home/ubuntu/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=ee65398b406be48706da23a168fb1626', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/install:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install:/home/ubuntu/ws_test/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ubuntu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ubuntu/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/bundled/scripts/noConfigScripts:/home/ubuntu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand', 'SESSION_MANAGER': 'local/ubuntu:@/tmp/.ICE-unix/2215,unix/ubuntu:/tmp/.ICE-unix/2215', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/f4b2c84f_3dd2_4faf_87b2_e4b5be641cef', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/ubuntu/.vscode/extensions/ms-python.debugpy-2025.14.1-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-81f4d4735a09fbcf.txt', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'PYTHONSTARTUP': '/home/ubuntu/.config/Code/User/workspaceStorage/871038a8614b84550ee2305c06ad8b34/ms-python.python/pythonrc.py', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XV22E3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-5d75c9900d.sock', 'GNOME_TERMINAL_SERVICE': ':1.105', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/install/py03_action:/home/ubuntu/ws01_plumbing/install/cpp03_action:/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_service:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ubuntu/ws01_plumbing/build/cpp04_param', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=ee65398b406be48706da23a168fb1626', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ubuntu/ws01_plumbing/install/py03_action/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py02_service/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/py01_topic/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/cpp02_python/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pky_py/lib/python3.12/site-packages:/home/ubuntu/ws_test/install/pkg2_hello_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/ubuntu/ws01_plumbing/install/cpp03_action:/home/ubuntu/ws01_plumbing/install/cpp02_service:/home/ubuntu/ws01_plumbing/install/cpp01_topic:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/src/base_interfaces_demo/install/base_interfaces_demo:/home/ubuntu/ws_test/install/pkg1:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/ubuntu/ws01_plumbing/install/py03_action:/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy'}), 'shell': False}
+[8.106705] (cpp04_param) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[8.107927] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/lib/cpp04_param/param_server\n'}
+[8.109754] (cpp04_param) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/cpp04_param/lib/cpp04_param/param_server" to ""\n'}
+[8.110529] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/lib/cpp04_param/param_client\n'}
+[8.111952] (cpp04_param) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ubuntu/ws01_plumbing/install/cpp04_param/lib/cpp04_param/param_client" to ""\n'}
+[8.112993] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/ament_index/resource_index/package_run_dependencies/cpp04_param\n'}
+[8.113241] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/ament_index/resource_index/parent_prefix_path/cpp04_param\n'}
+[8.114703] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/ament_prefix_path.sh\n'}
+[8.115162] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/ament_prefix_path.dsv\n'}
+[8.115251] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/path.sh\n'}
+[8.115321] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/environment/path.dsv\n'}
+[8.115370] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.bash\n'}
+[8.115403] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.sh\n'}
+[8.115433] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.zsh\n'}
+[8.116209] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/local_setup.dsv\n'}
+[8.116838] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/package.dsv\n'}
+[8.117225] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/ament_index/resource_index/packages/cpp04_param\n'}
+[8.117888] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/cmake/cpp04_paramConfig.cmake\n'}
+[8.118059] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/cmake/cpp04_paramConfig-version.cmake\n'}
+[8.121278] (cpp04_param) StdoutLine: {'line': b'-- Installing: /home/ubuntu/ws01_plumbing/install/cpp04_param/share/cpp04_param/package.xml\n'}
+[8.123561] (cpp04_param) CommandEnded: {'returncode': 0}
+[8.130727] (-) TimerEvent: {}
+[8.158762] (cpp04_param) JobEnded: {'identifier': 'cpp04_param', 'rc': 0}
+[8.161664] (-) EventReactorShutdown: {}

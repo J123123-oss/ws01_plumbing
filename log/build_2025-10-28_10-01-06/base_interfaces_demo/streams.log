@@ -1,0 +1,252 @@
+[0.011s] Invoking command in '/home/ubuntu/ws01_plumbing/build/base_interfaces_demo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ubuntu/ws01_plumbing/build/base_interfaces_demo -- -j2 -l2
+[0.079s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.097s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.181s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.188s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.234s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.269s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.271s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.594s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[0.692s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.813s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.817s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[1.097s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[1.124s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.179s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.179s] -- Configured cppcheck include dirs: 
+[1.179s] -- Configured cppcheck exclude dirs and/or files: 
+[1.181s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.181s] -- Configured 'flake8' exclude dirs and/or files: 
+[1.184s] -- Added test 'lint_cmake' to check CMake code style
+[1.186s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.198s] -- Added test 'uncrustify' to check C / C++ code style
+[1.198s] -- Configured uncrustify additional arguments: 
+[1.200s] -- Added test 'xmllint' to check XML markup files
+[1.203s] -- Configuring done (1.1s)
+[1.279s] -- Generating done (0.1s)
+[1.286s] -- Build files have been written to: /home/ubuntu/ws01_plumbing/build/base_interfaces_demo
+[1.309s] [  1%] Built target base_interfaces_demo__rosidl_generator_type_description
+[1.329s] [  1%] Built target ament_cmake_python_copy_base_interfaces_demo
+[1.332s] [  3%] Built target base_interfaces_demo__cpp
+[1.362s] [ 24%] Built target base_interfaces_demo__rosidl_generator_c
+[1.387s] [ 33%] Built target base_interfaces_demo__rosidl_typesupport_cpp
+[1.420s] [ 42%] Built target base_interfaces_demo__rosidl_typesupport_fastrtps_c
+[1.469s] [ 51%] Built target base_interfaces_demo__rosidl_typesupport_introspection_c
+[1.509s] [ 61%] Built target base_interfaces_demo__rosidl_typesupport_c
+[1.559s] [ 70%] Built target base_interfaces_demo__rosidl_typesupport_fastrtps_cpp
+[1.583s] running egg_info
+[1.591s] [ 79%] Built target base_interfaces_demo__rosidl_typesupport_introspection_cpp
+[1.593s] writing base_interfaces_demo.egg-info/PKG-INFO
+[1.593s] writing dependency_links to base_interfaces_demo.egg-info/dependency_links.txt
+[1.593s] writing top-level names to base_interfaces_demo.egg-info/top_level.txt
+[1.604s] [ 79%] Built target base_interfaces_demo
+[1.617s] [ 81%] Built target base_interfaces_demo__py
+[1.622s] reading manifest file 'base_interfaces_demo.egg-info/SOURCES.txt'
+[1.627s] writing manifest file 'base_interfaces_demo.egg-info/SOURCES.txt'
+[1.656s] [ 88%] Built target base_interfaces_demo__rosidl_generator_py
+[1.663s] [ 88%] Built target ament_cmake_python_build_base_interfaces_demo_egg
+[1.691s] [ 92%] Built target base_interfaces_demo_s__rosidl_typesupport_fastrtps_c
+[1.714s] [ 96%] Built target base_interfaces_demo_s__rosidl_typesupport_introspection_c
+[1.727s] [100%] Built target base_interfaces_demo_s__rosidl_typesupport_c
+[1.744s] Invoked command in '/home/ubuntu/ws01_plumbing/build/base_interfaces_demo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ubuntu/ws01_plumbing/build/base_interfaces_demo -- -j2 -l2
+[1.775s] Invoking command in '/home/ubuntu/ws01_plumbing/build/base_interfaces_demo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ubuntu/ws01_plumbing/build/base_interfaces_demo
+[1.796s] -- Install configuration: ""
+[1.796s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/ament_index/resource_index/rosidl_interfaces/base_interfaces_demo
+[1.796s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/msg/Student.json
+[1.796s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/srv/AddInts.json
+[1.796s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/action/Progress.json
+[1.796s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[1.796s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[1.796s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_generator_c__visibility_control.h
+[1.796s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/student.h
+[1.796s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[1.796s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__struct.h
+[1.797s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__description.c
+[1.797s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__functions.c
+[1.798s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.h
+[1.803s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__functions.h
+[1.803s] -- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.c
+[1.804s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv
+[1.804s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/add_ints.h
+[1.804s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail
+[1.804s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__functions.h
+[1.804s] -- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.c
+[1.804s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.h
+[1.804s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__functions.c
+[1.806s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__struct.h
+[1.808s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__description.c
+[1.808s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action
+[1.813s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail
+[1.813s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__description.c
+[1.813s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__type_support.h
+[1.817s] -- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__type_support.c
+[1.817s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__functions.h
+[1.817s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__functions.c
+[1.817s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__struct.h
+[1.817s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/progress.h
+[1.817s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/environment/library_path.sh
+[1.817s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/environment/library_path.dsv
+[1.817s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_c.so
+[1.817s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[1.817s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[1.817s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[1.817s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_fastrtps_c.h
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__rosidl_typesupport_fastrtps_c.h
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__rosidl_typesupport_fastrtps_c.h
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_c.so
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_introspection_c.h
+[1.818s] -- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.c
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__rosidl_typesupport_introspection_c.h
+[1.818s] -- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.c
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail
+[1.818s] -- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__type_support.c
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__rosidl_typesupport_introspection_c.h
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_c.so
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_c.so
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__builder.hpp
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__struct.hpp
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__traits.hpp
+[1.818s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.hpp
+[1.820s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/student.hpp
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__traits.hpp
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__struct.hpp
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__builder.hpp
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.hpp
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/add_ints.hpp
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__type_support.hpp
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__traits.hpp
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__struct.hpp
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__builder.hpp
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/progress.hpp
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_fastrtps_cpp.hpp
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/dds_fastrtps
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/dds_fastrtps
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__rosidl_typesupport_fastrtps_cpp.hpp
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__rosidl_typesupport_fastrtps_cpp.hpp
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/dds_fastrtps
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_fastrtps_cpp.so
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo
+[1.821s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg
+[1.829s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__type_support.cpp
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/msg/detail/student__rosidl_typesupport_introspection_cpp.hpp
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__rosidl_typesupport_introspection_cpp.hpp
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/srv/detail/add_ints__type_support.cpp
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__rosidl_typesupport_introspection_cpp.hpp
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/include/base_interfaces_demo/base_interfaces_demo/action/detail/progress__type_support.cpp
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_introspection_cpp.so
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_typesupport_cpp.so
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/environment/pythonpath.sh
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/environment/pythonpath.dsv
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info
+[1.830s] -- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info/top_level.txt
+[1.830s] -- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info/SOURCES.txt
+[1.830s] -- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info/PKG-INFO
+[1.830s] -- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info/dependency_links.txt
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.so
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.so
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.so
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_introspection_c.c
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg/_student_s.c
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg/__init__.py
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg/_student.py
+[1.830s] -- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/__init__.py
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_c.c
+[1.830s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/srv
+[1.831s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/srv/_add_ints.py
+[1.831s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/srv/__init__.py
+[1.831s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/srv/_add_ints_s.c
+[1.831s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/action
+[1.831s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/action/_progress_s.c
+[1.831s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/action/__init__.py
+[1.831s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/action/_progress.py
+[1.831s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/_base_interfaces_demo_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.915s] Listing '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo'...
+[1.915s] Compiling '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/__init__.py'...
+[1.915s] Listing '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/action'...
+[1.915s] Listing '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/msg'...
+[1.915s] Listing '/home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/srv'...
+[1.928s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_fastrtps_c.so
+[1.929s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_introspection_c.so
+[1.934s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/base_interfaces_demo_s__rosidl_typesupport_c.so
+[1.934s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/libbase_interfaces_demo__rosidl_generator_py.so
+[1.934s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/msg/Student.idl
+[1.934s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/srv/AddInts.idl
+[1.934s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/action/Progress.idl
+[1.934s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/msg/Student.msg
+[1.934s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/srv/AddInts.srv
+[1.934s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/action/Progress.action
+[1.934s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/ament_index/resource_index/package_run_dependencies/base_interfaces_demo
+[1.934s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/ament_index/resource_index/parent_prefix_path/base_interfaces_demo
+[1.934s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/environment/ament_prefix_path.sh
+[1.934s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/environment/ament_prefix_path.dsv
+[1.934s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/environment/path.sh
+[1.934s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/environment/path.dsv
+[1.934s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.bash
+[1.935s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.sh
+[1.936s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.zsh
+[1.936s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/local_setup.dsv
+[1.936s] -- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/package.dsv
+[1.937s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/ament_index/resource_index/packages/base_interfaces_demo
+[1.939s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cExport.cmake
+[1.939s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cExport-noconfig.cmake
+[1.940s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cExport.cmake
+[1.941s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.942s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cExport.cmake
+[1.942s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.943s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cExport.cmake
+[1.943s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cExport-noconfig.cmake
+[1.944s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_cppExport.cmake
+[1.944s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.945s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.946s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cppExport.cmake
+[1.946s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.946s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cppExport.cmake
+[1.947s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demo__rosidl_typesupport_cppExport-noconfig.cmake
+[1.947s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_pyExport.cmake
+[1.947s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/export_base_interfaces_demo__rosidl_generator_pyExport-noconfig.cmake
+[1.947s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake-extras.cmake
+[1.947s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.948s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.948s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_libraries-extras.cmake
+[1.948s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/ament_cmake_export_targets-extras.cmake
+[1.949s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.949s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.949s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demoConfig.cmake
+[1.949s] -- Up-to-date: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/cmake/base_interfaces_demoConfig-version.cmake
+[1.950s] -- Installing: /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/package.xml
+[1.957s] Invoked command in '/home/ubuntu/ws01_plumbing/build/base_interfaces_demo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/py02_service:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/cpp02_python:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ubuntu/ws01_plumbing/build/base_interfaces_demo

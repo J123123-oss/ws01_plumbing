@@ -1,0 +1,45 @@
+[0.017s] Invoking command in '/home/ubuntu/ws01_plumbing/build/cpp01_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/py01:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ubuntu/ws01_plumbing/src/cpp01_topic -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ws01_plumbing/install/cpp01_topic
+[0.207s] -- The C compiler identification is GNU 13.3.0
+[0.375s] -- The CXX compiler identification is GNU 13.3.0
+[0.405s] -- Detecting C compiler ABI info
+[0.627s] -- Detecting C compiler ABI info - done
+[0.643s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.643s] -- Detecting C compile features
+[0.646s] -- Detecting C compile features - done
+[0.662s] -- Detecting CXX compiler ABI info
+[0.831s] -- Detecting CXX compiler ABI info - done
+[0.851s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.858s] -- Detecting CXX compile features
+[0.859s] -- Detecting CXX compile features - done
+[0.904s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.078s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.203s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.274s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.286s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.309s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.333s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.456s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.459s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.568s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.600s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.700s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.823s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.854s] [31mCMake Error at CMakeLists.txt:12 (find_package):
+[1.854s]   By not providing "Findbase_interfaces_demo.cmake" in CMAKE_MODULE_PATH this
+[1.854s]   project has asked CMake to find a package configuration file provided by
+[1.854s]   "base_interfaces_demo", but CMake did not find one.
+[1.854s] 
+[1.854s]   Could not find a package configuration file provided by
+[1.854s]   "base_interfaces_demo" with any of the following names:
+[1.854s] 
+[1.854s]     base_interfaces_demoConfig.cmake
+[1.854s]     base_interfaces_demo-config.cmake
+[1.854s] 
+[1.854s]   Add the installation prefix of "base_interfaces_demo" to CMAKE_PREFIX_PATH
+[1.854s]   or set "base_interfaces_demo_DIR" to a directory containing one of the
+[1.854s]   above files.  If "base_interfaces_demo" provides a separate development
+[1.855s]   package or SDK, be sure it has been installed.
+[1.855s] 
+[1.855s] [0m
+[1.856s] -- Configuring incomplete, errors occurred!
+[1.869s] Invoked command in '/home/ubuntu/ws01_plumbing/build/cpp01_topic' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ws01_plumbing/install/base_interfaces_demo:/home/ubuntu/ws01_plumbing/install/py01_topic:/home/ubuntu/ws01_plumbing/install/py01:/home/ubuntu/ws_test/install/pky_py:/home/ubuntu/ws_test/install/pkg2_hello_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ubuntu/ws01_plumbing/src/cpp01_topic -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ws01_plumbing/install/cpp01_topic

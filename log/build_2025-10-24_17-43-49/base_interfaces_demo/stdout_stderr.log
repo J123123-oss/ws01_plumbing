@@ -1,0 +1,32 @@
+running egg_info
+creating ../../build/base_interfaces_demo/base_interfaces_demo.egg-info
+writing ../../build/base_interfaces_demo/base_interfaces_demo.egg-info/PKG-INFO
+writing dependency_links to ../../build/base_interfaces_demo/base_interfaces_demo.egg-info/dependency_links.txt
+writing requirements to ../../build/base_interfaces_demo/base_interfaces_demo.egg-info/requires.txt
+writing top-level names to ../../build/base_interfaces_demo/base_interfaces_demo.egg-info/top_level.txt
+writing manifest file '../../build/base_interfaces_demo/base_interfaces_demo.egg-info/SOURCES.txt'
+reading manifest file '../../build/base_interfaces_demo/base_interfaces_demo.egg-info/SOURCES.txt'
+writing manifest file '../../build/base_interfaces_demo/base_interfaces_demo.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ubuntu/ws01_plumbing/build/base_interfaces_demo/build
+creating /home/ubuntu/ws01_plumbing/build/base_interfaces_demo/build/lib
+creating /home/ubuntu/ws01_plumbing/build/base_interfaces_demo/build/lib/base_interfaces_demo
+copying base_interfaces_demo/__init__.py -> /home/ubuntu/ws01_plumbing/build/base_interfaces_demo/build/lib/base_interfaces_demo
+running install
+running install_lib
+creating /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo
+copying /home/ubuntu/ws01_plumbing/build/base_interfaces_demo/build/lib/base_interfaces_demo/__init__.py -> /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo
+byte-compiling /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/ament_index
+creating /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/ament_index/resource_index
+creating /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/ament_index/resource_index/packages
+copying resource/base_interfaces_demo -> /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/ament_index/resource_index/packages
+copying package.xml -> /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo
+creating /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/msg
+copying msg/Student.msg -> /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/share/base_interfaces_demo/msg
+running install_egg_info
+Copying ../../build/base_interfaces_demo/base_interfaces_demo.egg-info to /home/ubuntu/ws01_plumbing/install/base_interfaces_demo/lib/python3.12/site-packages/base_interfaces_demo-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/ubuntu/ws01_plumbing/build/base_interfaces_demo/install.log'
